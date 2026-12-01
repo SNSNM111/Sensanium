@@ -37,6 +37,7 @@ An AI guide answers your questions, and every suggestion shows the data and the 
 
 Since the last update I've added:
 
+- **A new guided breathing.** One large card that glows. The glow swells as you breathe in and softens as you breathe out, and the seconds count down in the middle. Swipe between three rhythms, each in its own colour: Calm, Box and Wind down. Pick 1, 3 or 5 minutes.
 - **Your readings in colour.** On Health, every reading now has its own tile and its own colour: indigo for sleep, rose for HRV, sage for steps, gold for daylight and so on. Each tile shows the number, a small line of your last 7 days and how today compares with your own usual. Sleep is the big tile at the top.
 - **A calmer, more refined look.** Titles are now in an elegant serif, the colours are warm ivory and champagne on a deep evening tone, and the glass is finer. The main button on each screen is a soft ivory, small labels are spaced capitals, and screens fade into each other. I wanted it to feel like a place you're glad to open, quietly.
 - **Something good this week.** On Today, after your plan, there's now one thing worth booking: a treatment at a partner venue near you, or a trip. It only shows if you let your data choose, and your doctor's guidance still applies. Never more than one.
@@ -204,6 +205,15 @@ If you want, the check-in goes further: how rested, focused and connected you fe
 <tr>
 <td align="center" width="50%"><img src="docs/screenshots/readme/mind.png" alt="Mind screen with voluntary mood, energy and stress check-ins" width="260" /><br/><sub>Mood, energy and stress check-in</sub></td>
 <td align="center" width="50%"><img src="docs/screenshots/readme/ask.png" alt="Ask Sensanium screen saying it is an AI, Claude by Anthropic, running on your own Claude account, with up to 5 questions a day in the preview and no health data attached" width="260" /><br/><sub>Ask Sensanium · Claude, on your own Claude account</sub></td>
+</tr>
+</table>
+
+**Guided breathing** is one card that breathes with you. The glow grows as you breathe in and softens as you breathe out, with the seconds counting down in the middle and a thin ruler showing how far you are. There are three rhythms, each in its own colour: Calm (in 4, out 6), Box (4, 4, 4, 4) and Wind down (4, 7, 8). You choose 1, 3 or 5 minutes, and gentle taps on your phone can mark each change. The names only describe the rhythm. They don't promise anything.
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="docs/screenshots/readme/breathing-calm.png" alt="Guided breathing, Calm: a pink card with a deep glow in the middle, the number 4 in dots, breathe in, a ruler and 0:04 of 3:00 with a pause button" width="260" /><br/><sub>Calm · the glow grows as you breathe in</sub></td>
+<td align="center" width="50%"><img src="docs/screenshots/readme/breathing-wind-down.png" alt="Guided breathing, Wind down: a violet card, in 4, hold 7, out 8, ready when you are, with 1, 3 or 5 minutes and a start button" width="260" /><br/><sub>Wind down · each rhythm in its own colour</sub></td>
 </tr>
 </table>
 
