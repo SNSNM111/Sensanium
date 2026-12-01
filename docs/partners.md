@@ -15,7 +15,7 @@ The Treatments tab lets people book a sauna, a massage, thermal baths, a yoga cl
 ## What Sensanium promises
 
 - **The commission never decides what's suggested.** Treatments are matched to the person's data and preferences exactly as before partners existed, and a test checks this. Venue order is never paid for.
-- **The commission is stated** on the venue list, the booking screen, the review step and the email: "Sensanium earns 15% of the booking from the venue. You pay the venue's normal price, and it never changes which treatments Sensanium suggests to you."
+- **The commission is stated** on the venue list, the booking screen, the review step and the email, in one short line: "Sensanium earns 15% from the venue. You pay the venue's normal price." The venue list links to the [Disclaimers and safety](disclaimers.md) page, which explains who provides the treatment, that the commission never changes which treatments are suggested or their order, and that venues are shown in a fixed order none can pay to change.
 - **No health data goes to venues.** The database table for bookings has no health columns, and the request carries only what the person typed.
 - **Doctor's guidance still applies.** If the person's guidance leaves out heat, cold or massage, booking for that treatment is paused.
 - **Safety notes stay.** Sauna, thermal baths and cold water still say to check with a doctor first with a health condition or in pregnancy.

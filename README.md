@@ -37,6 +37,7 @@ An AI guide answers your questions, and every suggestion shows the data and the 
 
 Since the last update I've added:
 
+- **Less small print.** Older testers found the long notes under every card hard to read. So I moved the disclaimers to one page, **Disclaimers and safety**. Cards now keep only what's needed: a one-line safety note on sauna, thermal baths and cold water, and the commission on the booking screens.
 - **Book treatments at partner venues.** Tap any treatment to see partner venues with example prices and send a booking request. Sensanium earns 15% of each booking from the venue, and says so on every booking screen. You pay the venue's normal price, and the commission never changes what you're suggested.
 - **Healthy living, made personal.** A clearer focus: an AI guide to a healthier lifestyle and better food, tailored to your own data.
 - **A simpler Today.** How you're doing in one line at the top, then what to do today, in big, simple cards. The numbers and the reasons are still there, one tap away, under **Sensanium Insight** and **See your numbers**.
@@ -274,7 +275,7 @@ This tab used to be called Recovery. For people who aren't quitting anything, th
 This is the part I'm most excited about. Treatments and wellness trips each have their own tab, and neither one is a catalogue. Something only shows up because your own data points to it, and **Sensanium Insight** on the card shows the numbers and the rule. If nothing in your data says you need time away, Trips just says so. Meal ideas are in Today's plan.
 
 - **Trips** are matched to real places. The data you allow (sleep and bedtime, HRV and resting heart rate, overnight readings, steps and active minutes, daylight, and Mind check-ins) decides why a trip makes sense. Then the app picks where, from 13 types of destination around Europe, based on the season, the activities you like, your goals and, if your readings say take it easy, shorter travel. Each card names the country, the kind of hotel, what to do and why it matches. On the needs-recovery sample day in November, the Black Forest and the Gastein Valley come first (short nights, HRV 21% below normal, close by), then Madeira (not much daylight lately, mild and sunny all year).
-- **Treatments nearby**: a sauna, a massage, thermal baths or a gentle yoga class, matched to the same needs. Sauna and thermal baths are left out on days your readings say take it easy. Each one opens a map search near you. Sensanium doesn't book anything.
+- **Treatments nearby**: a sauna, a massage, thermal baths or a gentle yoga class, matched to the same needs. Sauna and thermal baths are left out on days your readings say take it easy. Each one can be booked at a partner venue or found nearby on a map.
 - **Journey check-ins** can shape trips too, but only with a separate switch that's off by default. Two or more strong-urge days in a week bring up places with calm routines, away from nightlife, and reaching a milestone brings a quiet day out to mark it. Only urge levels and milestones are used, never what you write.
 
 Matched trips and treatments stay hidden until you let your data choose, and treatments never use Journey data. The Treatments tab also has an easy swim and a cold plunge (also left out on easier days), plus a full list of treatments you can find nearby without using any data. The Wellness fund is on both tabs, and every trip card has Save for this trip.
@@ -296,6 +297,15 @@ Matched trips and treatments stay hidden until you let your data choose, and tre
 <tr>
 <td align="center" width="50%"><img src="docs/screenshots/readme/treatment-partners.png" alt="A massage: book at a partner venue. Sample venues: Calm Hands Massage Studio in Amsterdam Centrum at 75 euros per person for 60 minutes, and Linen and Leaf Day Spa in Haarlem at 85 euros, each with Request to book, and the note that Sensanium earns 15% of the booking from the venue" width="260" /><br/><sub>Partner venues for a treatment · sample venues</sub></td>
 <td align="center" width="50%"><img src="docs/screenshots/readme/booking-request.png" alt="Request to book at Calm Hands Massage Studio: tomorrow, evening, 2 people, about 150 euros paid at the venue (example price), name, email, notes and consent to be contacted" width="260" /><br/><sub>Request to book · paid at the venue</sub></td>
+</tr>
+</table>
+
+**The small print, in one place.** A card used to end with three sentences of disclaimers. Now it ends with the buttons. Only sauna, thermal baths and cold water keep one short line: "Health condition or pregnant? Check with your doctor first." Tapping it opens **Disclaimers and safety**, a single page you can also reach from your profile, the welcome screen and the booking screens. It says plainly that Sensanium isn't medical care or an emergency service, when to check with a doctor, how suggestions are chosen, how the 15% commission works, and what happens with your data. What has to stay on the screen, and why, is in [Disclaimers and safety](docs/disclaimers.md).
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="docs/screenshots/readme/treatment-card-short.png" alt="A cold plunge matched to your data, with Sensanium Insight, Book with a partner, Find one nearby, and one short line: Health condition or pregnant? Check with your doctor first" width="260" /><br/><sub>A card with one short safety line</sub></td>
+<td align="center" width="50%"><img src="docs/screenshots/readme/disclaimers.png" alt="Disclaimers and safety: not medical care, not for emergencies (call 112, or a crisis line such as 116 123), and heat, cold and exercise" width="260" /><br/><sub>Disclaimers and safety · one page</sub></td>
 </tr>
 </table>
 
@@ -506,6 +516,8 @@ People should be able to use Sensanium without feeling measured, judged or sold 
 
 Doctors and psychologists have their own pages. [Talking to a doctor](docs/doctors.md) and [Talking to an addiction psychologist](docs/psychologists.md) cover why people would see one through Sensanium and which EU rules apply (medical devices, cross-border telemedicine, prescriptions, the ban on advertising prescription medicines, GDPR, the European Health Data Space and referral fees).
 
+The small print has its own page. [Disclaimers and safety](docs/disclaimers.md) lists what the app's disclaimers page says and which short lines stay on the screens, like the commission at booking and the safety note on heat and cold.
+
 Partner bookings have their own page. [Partner venues and the 15% commission](docs/partners.md) covers Sensanium's role as a marketplace, how ranking and the commission are disclosed, the platform rules for venues, the ban on fake reviews, prices, and why the person pays the venue directly so Sensanium never holds their money.
 
 Money has its own page too. [Wellness fund and the EU rules](docs/wellness-fund.md) explains why Sensanium doesn't hold anyone's money yet (EU rules on deposits, e-money and payment services), what selling trips would mean under package travel rules, why a trip or treatment paid for with savings can't be called "free", and how saving through a licensed partner could work.
@@ -542,6 +554,7 @@ Sensanium/
 ├── docs/psychologists.md          # Talking to an addiction psychologist
 ├── docs/wellness-fund.md          # Saving toward a trip, and the EU rules
 ├── docs/partners.md               # Partner venues, the 15% commission and the EU rules
+├── docs/disclaimers.md            # The disclaimers page, and what stays on screen
 ├── docs/pitch/                    # Pitch deck (PDF + PowerPoint)
 ├── Today Page.png                 # Today's dashboard
 ├── Recommendation Section.png     # Daily recommendations
