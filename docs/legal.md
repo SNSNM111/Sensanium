@@ -34,7 +34,7 @@ They're written in plain English and assume the business is established in the N
 | **Consumer Rights Directive** 2011/83/EU, as amended by the Omnibus Directive (EU) 2019/2161 and Directive (EU) 2023/2673 | Pre-contract information; marketplace information (Art. 6a); 14-day withdrawal; a withdrawal button for online contracts (Art. 11a, from 19 June 2026) | Terms §1, §8 and §10; Legal notice | Build the withdrawal and cancellation buttons with paid membership; send a confirmation on a durable medium. |
 | **Digital Content Directive** (EU) 2019/770 | Conformity, updates, remedies, changes to the service | Terms §12 | None for the prototype. |
 | **Unfair Contract Terms Directive** 93/13/EEC | Plain, fair terms; no unfair exclusions | Plain language; liability not limited beyond the law (Terms §13); 30 days' notice of changes (Terms §15) | Lawyer review. |
-| **Unfair Commercial Practices Directive** 2005/29/EC (with Omnibus) | Ranking parameters, labelled paid placement, no fake reviews | Terms §8; fixed venue order; no reviews; commission stated at booking | Verified reviews only, if added. |
+| **Unfair Commercial Practices Directive** 2005/29/EC (with Omnibus) | Ranking parameters, labelled paid placement, no fake reviews | Terms §8 (ranking by your city, then your country, each in a fixed order); private "How was it?" ratings, never published; commission stated at booking; "Included by" perks never change the order | Verified reviews only, if added. |
 | **Platform-to-Business Regulation** (EU) 2019/1150 | Clear terms for business users (venues), ranking, complaints | [Partner venues](partners.md) | Partner terms before the first venue signs. |
 | **Digital Services Act** (EU) 2022/2065 | Points of contact (Art. 11 and 12); terms on content (Art. 14); notice and action (Art. 16); reasons for restrictions (Art. 17) | Terms §11 and §17; Legal notice | Small enterprises are exempt from the marketplace duties (Art. 29); check again as Sensanium grows. |
 | **e-Commerce Directive** 2000/31/EC, Art. 5 | Provider details | Legal notice | Fill in the company details. |
@@ -43,6 +43,12 @@ They're written in plain English and assume the business is established in the N
 | **Payment Services Directive** (EU) 2015/2366 | Licence to hold or move others' money | Sensanium holds no money (Terms §8 and §9; [Wellness fund](wellness-fund.md)) | A licensed payment provider, if payments ever run through the app. |
 | **European Accessibility Act** (EU) 2019/882 | Accessible e-commerce services (since 28 June 2025) | Large text, labelled buttons, screen-reader labels | Microenterprises are exempt; do an accessibility check before growing past that. |
 | **Rome I** (EC) 593/2008, **Brussels I bis** (EU) 1215/2012 and the end of the ODR platform (Regulation (EU) 2024/3228) | The consumer keeps their own country's protections and courts; no ODR link needed after 20 July 2025 | Terms §16 | Decide whether to join an ADR body (for example De Geschillencommissie). |
+
+## Sensanium for Work and more countries
+
+- **Employers and insurers** pay for memberships with a code. They are not a party to the person's data: they see only how many people use their code, and only for groups of 10 or more (a `sponsor_usage` view the team reads; nobody signed in can see it). Codes are checked only on the server (`redeem_sponsor_code`), with 10 wrong tries a day at most. Terms §10 and the Privacy notice cover it.
+- **Before the first employer signs:** a written agreement that rules out asking for individual data, and a check that a count of 10 can't single anyone out in small teams. If an employer pays, look again at whether the membership is still a consumer contract (it is, between the person and Sensanium).
+- **More countries:** bookings open country by country (now the Netherlands and Germany, Berlin). The documents are written for a Dutch company and EU consumers; Rome I and Brussels I bis keep each person's own country's protections (Terms §16). Before opening a country, check its consumer and health-advertising rules and add a translation. The Legal notice and Terms will pick the person's country version once there's more than one.
 
 ## Before launch, in short
 

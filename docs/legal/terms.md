@@ -55,8 +55,9 @@ When you book through Sensanium, these rules apply:
 - **We are an online marketplace.** The venue provides the treatment. It is a trader, and your contract for the treatment is with the venue, under its terms.
 - **We are responsible for passing on your booking request.** The venue is responsible for the treatment itself, its safety and its cancellation rules.
 - **You pay the venue its normal price, including VAT.** The venue pays Sensanium a **15% commission**. This never changes which treatments are suggested to you or their order.
-- **Ranking.** Treatments are matched to your data and preferences only. Venues for a treatment are shown in a fixed order that no one can pay to change. If we ever show paid placement, it will be labelled as an ad.
-- **No reviews yet.** If we add reviews, they'll come only from people who booked, and we'll explain how we check that.
+- **Ranking.** Treatments are matched to your data and preferences only. Venues for a treatment are shown by where you live: your city first, then the rest of your country, each in a fixed order that no one can pay to change. If we ever show paid placement, it will be labelled as an ad.
+- **Where we're open.** Bookings open country by country. Where they aren't open yet, the rest of Sensanium still works, and you can ask for one email when they open.
+- **No reviews yet.** After a treatment you can rate it privately, from 1 to 5. Ratings are never published. We use them only to improve which partners we show. If we add reviews, they'll come only from people who booked, and we'll explain how we check that.
 - A booking request contains only what you type, never your health data.
 - Until real venues join, the venues are labelled **samples** with example prices.
 
@@ -68,6 +69,7 @@ When you book through Sensanium, these rules apply:
 ## 10. Price, payment and your right of withdrawal
 
 - **The prototype is free.**
+- **Sensanium for Work.** Your employer or insurer can pay for your membership with a code. Then you don't pay, and these terms still apply between you and us. They never see your data, only how many people use Sensanium, and only for groups of 10 or more. Treatments they pay for are marked "Included by" them, which never changes what we suggest or the order. You can stop using the code at any time in Profile; your membership then continues on the normal terms.
 - When paid membership starts, we'll show the full price including VAT before you buy. You'll pay monthly and can cancel at any time in the app, with effect from the end of the paid month.
 - **Right of withdrawal.** You can withdraw from a paid membership within **14 days** of buying it, without giving a reason, using the withdrawal button in the app or by emailing [[EMAIL]].
   - If you ask us to start the membership straight away and then withdraw, you pay only for the days you used. This follows the Consumer Rights Directive 2011/83/EU, Article 14(3).

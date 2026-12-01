@@ -21,6 +21,19 @@ The controller is [[COMPANY]], [[ADDRESS]], [[EMAIL]]. Our data protection offic
 - Legal basis: our contract with you (Article 6(1)(b)). Allergies are health data, so for them your explicit consent (Article 9(2)(a)).
 - Kept until you change or delete them.
 
+**Where you live and your language.** Your country and city if you give them, never your address, and the app language.
+- Used to show partner venues and professionals near you, and to know where bookings are open.
+- Legal basis: our contract with you (Article 6(1)(b)).
+- If bookings aren't open in your country and you ask us to tell you when they are, we keep that email for that one message.
+  - Legal basis: your consent (Article 6(1)(a)). Remove it in Profile at any time.
+- Kept until you change or delete them.
+
+**Sensanium for Work.** If your employer or insurer pays for your membership, the code, the company and the end date.
+- Used to cover your membership and mark the treatments they pay for.
+- Legal basis: our contract with you (Article 6(1)(b)).
+- Your employer or insurer receives none of your data. They see only how many people use their code, and only for groups of 10 or more. Venues invoice them for perks without saying who booked.
+- Kept until you stop using the code or delete your account.
+
 **Health data you switch on.** Sleep, heart (HRV, resting heart rate), activity, overnight signals, daylight, Mind check-ins, body measurements, what you log in Your measurements, and your doctor's guidance ticks (never a reason or diagnosis).
 - Used to make your suggestions, and only for that.
 - Legal basis: your explicit consent, given per data type in **Data & consent** (Articles 6(1)(a) and 9(2)(a)). You can withdraw it at any time with the same switch. Withdrawing doesn't affect what happened before.
@@ -53,6 +66,7 @@ The controller is [[COMPANY]], [[ADDRESS]], [[EMAIL]]. Our data protection offic
 
 **Requests you send.** Session requests to professionals, treatment bookings and stay inquiries: what you type, and your consent to be contacted.
 - A session request shares a health summary only if you tick it (Article 9(2)(a)).
+- After a treatment you can rate it from 1 to 5. The rating stays private. We use it only to improve which partners we show, and never publish it or pass it on.
 - Legal basis: our contract with you, and the steps you ask us to take before one (Article 6(1)(b)).
 - Kept for 2 years, for questions and disputes, then deleted. You can delete them sooner.
 
@@ -68,6 +82,7 @@ The controller is [[COMPANY]], [[ADDRESS]], [[EMAIL]]. Our data protection offic
   - our AI provider, for Ask in the app;
   - our wearable partner, for wearable readings.
 - **Professionals, partner venues and travel providers**, but only what's in a request you send. They are responsible for it from then on.
+- **Your employer or insurer**, if you use their code: only a count of people using it, for groups of 10 or more. Never who you are, and never your data.
 - **Nobody else.** We never sell your data, and never use your health data for ads or to target offers.
 
 ## 4. Data outside the EU

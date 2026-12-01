@@ -37,6 +37,11 @@ An AI guide answers your questions, and every suggestion shows the data and the 
 
 Since the last update I've added:
 
+- **Something good this week.** On Today, after your plan, there's now one thing worth booking: a treatment at a partner venue near you, or a trip. It only shows if you let your data choose, and your doctor's guidance still applies. Never more than one.
+- **Your bookings.** Treatments, stays and sessions are in one list now, with their status and Book again. The day after a treatment, the app asks "How was it?". Your rating stays private. I only use it to pick better partners.
+- **Where you live.** The app asks for your country and city, never your address. Bookings open country by country, starting with the Netherlands and Berlin. Everywhere else the app still works, and you can leave an email to hear when bookings open. It's in English for now. German and Dutch are being translated.
+- **Sensanium for Work.** Your employer or insurer can pay for your membership with a code. They never see your data. They only see how many people use Sensanium, and only for groups of 10 or more. Treatments they pay for say "Included by" them, and that never changes what you're suggested.
+- **A new tab order.** Today, Trips and Treatments come first, then Mind, Health, Fitness and Journey.
 - **Ask knows how you're doing, if you want it to.** Switch on **Let Ask see my summary** and Ask can answer "How am I doing overall?" from your own data: sleep, heart and activity against your usual, your check-in, your plan and what you logged. You can read the exact summary first. It's off until you turn it on, and Journey, notes, weight and medical readings never go.
 - **Terms, privacy and legal notice.** The app now has plain-language Terms of use, a Privacy notice and a Legal notice, written for EU law. They're one tap away before you start and in your profile, and the app keeps a record of when you accepted them. Your consent to health data stays separate.
 - **Your measurements.** You can now log any of 1,200 health metrics, from water and sleep to how your back feels. Search for one, pick from a short list, or browse 12 areas. Each one has the simplest input for it: a number, 0 to 10, a count with plus and minus, or yes and no. About fifty everyday ones can shape suggestions, like more water, a cooler bedroom or standing up once an hour. Medical readings and home tests are shown, never interpreted.
@@ -152,7 +157,7 @@ Step 4 is the one I care about most. A bad night's sleep should never turn into 
 
 ## Inside the prototype
 
-The app has seven tabs: Today, Mind, Health, Fitness, Treatments, Trips and Journey. There's also a way to reach a real professional when self-help isn't enough. On a phone the tab bar scrolls sideways instead of cramming seven tabs into one row.
+The app has seven tabs: Today, Trips, Treatments, Mind, Health, Fitness and Journey. Trips and Treatments sit next to Today because bookings are how I want Sensanium to earn most of its money. There's also a way to reach a real professional when self-help isn't enough. On a phone the tab bar scrolls sideways instead of cramming seven tabs into one row.
 
 ### 01. Today: a plan that doesn't ask too much
 
@@ -326,7 +331,16 @@ Matched trips and treatments stay hidden until you let your data choose, and tre
 
 <p align="center"><img src="docs/screenshots/readme/treatments-all.png" alt="All treatments, each with a photo on the left: a sauna session, a massage, thermal baths, a gentle yoga class, an easy swim and a cold plunge, each with a map pin to find one nearby" width="260" /><br/><sub>All treatments, each with its photo</sub></p>
 
-**Book at a partner venue.** Tap a treatment, or **Book with a partner** on a matched one, and you see partner venues for it: the area, an example price per person and what's included. You pick a day, a time of day and how many people, add your name and email, and send a request; the Sensanium team books it with the venue. You pay the venue directly at its normal price, and the venue pays Sensanium 15%. The request contains only what you type, never your health data. The commission never changes which treatments you're suggested or their order, and if your doctor's guidance leaves out heat, cold or massage, booking for it is paused. For now the venues are samples with fictional names and example prices, and there are no ratings. How this fits EU marketplace rules is in [Partner venues and the 15% commission](docs/partners.md).
+**Book at a partner venue.** Tap a treatment, or **Book with a partner** on a matched one, and you see partner venues for it: the area, an example price per person and what's included. You pick a day, a time of day and how many people, add your name and email, and send a request; the Sensanium team books it with the venue. You pay the venue directly at its normal price, and the venue pays Sensanium 15%. The request contains only what you type, never your health data. The commission never changes which treatments you're suggested or their order, and if your doctor's guidance leaves out heat, cold or massage, booking for it is paused. For now the venues are samples with fictional names and example prices, in the Netherlands and Berlin. Venues in your city come first, then the rest of your country. There are no public ratings. How this fits EU marketplace rules is in [Partner venues and the 15% commission](docs/partners.md).
+
+**Something good this week, and Your bookings.** Today now ends with one thing worth booking: the first treatment your data points to, at a partner venue near you, or else a matched trip for the concierge. It only shows if you let your data choose trips and treatments, and your doctor's guidance still leaves things out. Everything you ask to book goes into **Your bookings**, with its status. The day after a treatment it asks "How was it?", 1 to 5. That rating is private and only helps me choose better partners.
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="docs/screenshots/readme/today-something-good.png" alt="Today: Something good this week, a gentle yoga class at a sample venue in Amsterdam West, about 18 euros per person as an example price, with Request a booking and the 15% commission line, and How was it? for a sauna session below (sample data)" width="260" /><br/><sub>Something good this week · sample data</sub></td>
+<td align="center" width="50%"><img src="docs/screenshots/readme/your-bookings.png" alt="Your bookings: a confirmed yoga class, a sauna session marked done with How was it? from 1 to 5, and a stay inquiry for Madeira marked sent" width="260" /><br/><sub>Your bookings, with a private How was it?</sub></td>
+</tr>
+</table>
 
 <table>
 <tr>
@@ -510,6 +524,16 @@ The plan is for the public beta to be **ready to download in spring 2027** on iP
 
 Next to the careful base case, the deck and financial plan now show an upside scenario. The first two years are the same. From Year 3, three levers take over: trips and partner-venue treatments become the main business, Sensanium opens in 14 EU countries, and employers and insurers pay for their staff. That reaches about €146M revenue in Year 7, worth about €1B at 7× revenue, on €34M raised. It only works if far more members keep paying than is usual today. Each funding round has a gate it must pass first. Details: [Path to €1B](docs/financial-plan.md#path-to-1b-upside-scenario).
 
+The app is now ready for those three levers. Bookings sit next to Today, with one booking idea a week and one list of everything booked. You tell the app where you live, and bookings open country by country. And employers and insurers can pay with a code, without ever seeing anyone's data. What's built, and what isn't yet, is in [App interface for the €1B path](docs/one-billion-interface.md).
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="docs/screenshots/readme/onboarding-place.png" alt="Onboarding step 2 of 5, Where do you live?: Germany and Berlin chosen, only your country and city, never your address" width="220" /><br/><sub>Where do you live?</sub></td>
+<td align="center" width="33%"><img src="docs/screenshots/readme/onboarding-place-waitlist.png" alt="We're not in France yet: everything else works, and a tick box to get one email when bookings open" width="220" /><br/><sub>Not open yet: one email when it is</sub></td>
+<td align="center" width="33%"><img src="docs/screenshots/readme/membership.png" alt="Profile: Membership covered by Example Employer (sample) with What your employer sees and Stop using this code, then Country and language" width="220" /><br/><sub>Sensanium for Work · sample code</sub></td>
+</tr>
+</table>
+
 ### Use of the €300k
 
 Two people for the first 12 months, me (€60k) and a technical co-founder (€54k), and **€186k for the business**: marketing, running costs, legal and GDPR, professionals and the travel concierge, research, tools and a reserve.
@@ -561,6 +585,8 @@ Doctors and psychologists have their own pages. [Talking to a doctor](docs/docto
 
 The small print has its own page. [Disclaimers and safety](docs/disclaimers.md) lists what the app's disclaimers page says and which short lines stay on the screens, like the commission at booking and the safety note on heat and cold.
 
+Employers and insurers never see your data. With a code from work, they only learn how many people use Sensanium, and only for groups of 10 or more. The privacy notice says so, and the database is built so they can't see more.
+
 Partner bookings have their own page. [Partner venues and the 15% commission](docs/partners.md) covers Sensanium's role as a marketplace, how ranking and the commission are disclosed, the platform rules for venues, the ban on fake reviews, prices, and why the person pays the venue directly so Sensanium never holds their money.
 
 Money has its own page too. [Wellness fund and the EU rules](docs/wellness-fund.md) explains why Sensanium doesn't hold anyone's money yet (EU rules on deposits, e-money and payment services), what selling trips would mean under package travel rules, why a trip or treatment paid for with savings can't be called "free", and how saving through a licensed partner could work.
@@ -602,6 +628,7 @@ Sensanium/
 ├── docs/measurements.md           # 1,200 health metrics: logging, uses and rules
 ├── docs/legal.md                  # EU legal compliance: law by law, and what's left
 ├── docs/legal/                    # Terms of use, Privacy notice, Legal notice
+├── docs/one-billion-interface.md  # The app interface for the path to €1B
 ├── docs/pitch/                    # Pitch deck (PDF + PowerPoint)
 ├── Today Page.png                 # Today's dashboard
 ├── Recommendation Section.png     # Daily recommendations
