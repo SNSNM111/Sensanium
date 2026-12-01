@@ -37,6 +37,7 @@ An AI guide answers your questions, and every suggestion shows the data and the 
 
 Since the last update I've added:
 
+- **A calmer, more refined look.** Titles are now in an elegant serif, the colours are warm ivory and champagne on a deep evening tone, and the glass is finer. The main button on each screen is a soft ivory, small labels are spaced capitals, and screens fade into each other. I wanted it to feel like a place you're glad to open, quietly.
 - **Something good this week.** On Today, after your plan, there's now one thing worth booking: a treatment at a partner venue near you, or a trip. It only shows if you let your data choose, and your doctor's guidance still applies. Never more than one.
 - **Your bookings.** Treatments, stays and sessions are in one list now, with their status and Book again. The day after a treatment, the app asks "How was it?". Your rating stays private. I only use it to pick better partners.
 - **Where you live.** The app asks for your country and city, never your address. Bookings open country by country, starting with the Netherlands and Berlin. Everywhere else the app still works, and you can leave an email to hear when bookings open. It's in English for now. German and Dutch are being translated.
@@ -322,7 +323,7 @@ Matched trips and treatments stay hidden until you let your data choose, and tre
 
 <table>
 <tr>
-<td align="center" width="50%"><img src="docs/screenshots/readme/treatments.png" alt="Treatments: matched to you today, a gentle yoga class because 5 of the last 7 nights were short, with Find one nearby (sample data)" width="260" /><br/><sub>Treatments, matched to your data · sample data</sub></td>
+<td align="center" width="50%"><img src="docs/screenshots/readme/treatments.png" alt="Treatments: Your bookings at the top, then matched to you today, a gentle yoga class, with Book with a partner and Find one nearby (sample data)" width="260" /><br/><sub>Treatments, matched to your data · sample data</sub></td>
 <td align="center" width="50%"><img src="docs/screenshots/readme/trips.png" alt="Wellness trips: places your data points to, with the Wellness fund showing a massage reached (sample data)" width="260" /><br/><sub>Wellness trips and the Wellness fund · sample data</sub></td>
 </tr>
 </table>
@@ -344,7 +345,7 @@ Matched trips and treatments stay hidden until you let your data choose, and tre
 
 <table>
 <tr>
-<td align="center" width="50%"><img src="docs/screenshots/readme/treatment-partners.png" alt="A massage: book at a partner venue. Sample venues: Calm Hands Massage Studio in Amsterdam Centrum at 75 euros per person for 60 minutes, and Linen and Leaf Day Spa in Haarlem at 85 euros, each with Request to book, and the note that Sensanium earns 15% of the booking from the venue" width="260" /><br/><sub>Partner venues for a treatment · sample venues</sub></td>
+<td align="center" width="50%"><img src="docs/screenshots/readme/treatment-partners.png" alt="A gentle yoga class: book at a partner venue. Sample venues: Quiet Room Yoga in Amsterdam West at 18 euros per person for a 75-minute class, then elsewhere in the Netherlands, Slow Flow Studio in Rotterdam at 16 euros, each with Request to book" width="260" /><br/><sub>Partner venues for a treatment · sample venues</sub></td>
 <td align="center" width="50%"><img src="docs/screenshots/readme/booking-request.png" alt="Request to book at Calm Hands Massage Studio: tomorrow, evening, 2 people, about 150 euros paid at the venue (example price), name, email, notes and consent to be contacted" width="260" /><br/><sub>Request to book · paid at the venue</sub></td>
 </tr>
 </table>
