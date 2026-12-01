@@ -24,7 +24,8 @@
 
 Since the last update I've added:
 
-- **A simpler Today.** When you open the app, the first thing you see is what to do today, in big, simple cards. The numbers and the reasons are still there, one tap away, under **Why this?** and **See your numbers**.
+- **A simpler Today.** How you're doing in one line at the top, then what to do today, in big, simple cards. The numbers and the reasons are still there, one tap away, under **Sensanium Insight** and **See your numbers**.
+- **Suggestions from your routine.** On a good day, cycle to work instead of walking or take the longer way on your bike. On a quiet day, get off a stop early. On an easier day, ride gently. Plus a phone-free half hour before bed and reaching out to someone, when your check-ins point to them.
 - **Doctor's guidance.** If your doctor told you to avoid something for a while, like hard training, running, the sauna, cold water, massage or flying, you can tick it on Health and give it an end date. The app leaves those things out and tells you why. It only keeps the ticks, not the reason.
 - **Allergies.** You pick from the 14 allergens that EU food labels have to list, and the recipes in the app warn you and suggest a swap.
 - **Weight and medicines.** You can hide your weight completely. If a medicine changes your heart rate, you can switch heart data off.
@@ -68,11 +69,11 @@ It's early. What you see here is a prototype I'm designing and testing, not a fi
   <img src="docs/screenshots/readme/how-youre-doing.png" alt="Under the plan, How you're doing: a smiling face, Well recovered, one sentence about sleep, HRV, steps and mood, and a See your numbers button (sample data)" width="245" />
 </p>
 
-<p align="center"><sub>Left: Today starts with what to do. Middle: "Why this?" shows the data and the rule behind a suggestion. Right: how you're doing, in one sentence, with the numbers one tap away. Taken from the <a href="https://claude.ai/artifact/LD96zujSyhbhjV8VyR5LL5">interactive preview</a> with its built-in sample data (fictional readings, labelled in the app). These aren't live health or booking features.</sub></p>
+<p align="center"><sub>Left: Today starts with what to do. Middle: "Sensanium Insight" shows the data and the rule behind a suggestion. Right: how you're doing, in one sentence, with the numbers one tap away. Taken from the <a href="https://claude.ai/artifact/LD96zujSyhbhjV8VyR5LL5">interactive preview</a> with its built-in sample data (fictional readings, labelled in the app). These aren't live health or booking features.</sub></p>
 
 ### How a recommendation is made
 
-Nothing is suggested at random. Each suggestion compares today with your own last 14 days and adds your check-in and preferences if you gave them. The numbers and the rule it used are one tap away, under **Why this?** on the card.
+Nothing is suggested at random. Each suggestion compares today with your own last 14 days and adds your check-in and preferences if you gave them. The numbers and the rule it used are one tap away, under **Sensanium Insight** on the card.
 
 | What the data shows (sample) | What Sensanium suggests | Rule that fired |
 | --- | --- | --- |
@@ -125,9 +126,9 @@ The app has seven tabs: Today, Mind, Health, Fitness, Treatments, Trips and Jour
 
 ### 01. Today: a plan that doesn't ask too much
 
-When you open the app, the first thing you see is what to do today: a few things you can actually manage.
+When you open the app, you see how you're doing in one line, then what to do today: a few things you can actually manage.
 
-**Simple cards, numbers on request.** Each card shows what to do, when, one plain sentence and a way to do it, with a tick for when you've done it. The data behind it, why the time fits your day and the rule Sensanium used are one tap away under **Why this?**, in a pop-up. I want the app to be easy for everyone, including people who don't want to read a page of numbers before they start their day.
+**Simple cards, numbers on request.** Each card shows what to do, when, one plain sentence and a way to do it, with a tick for when you've done it. The data behind it, why the time fits your day and the rule Sensanium used are one tap away under **Sensanium Insight**, in a pop-up. I want the app to be easy for everyone, including people who don't want to read a page of numbers before they start their day.
 
 **Connect your wearable first.** Everything Sensanium suggests compares today with your own normal, and that normal comes from your wearable. So connecting one is the first step after creating an account, and a Start here card stays at the top of Today and Health until you do. Garmin, Oura, Withings and Polar are in testing through Thryve, and Apple Health and Health Connect are planned. In the preview nothing can be connected yet, and the app says so. You can skip it, type in your sleep and steps yourself, or try the sample data.
 
@@ -138,11 +139,11 @@ When you open the app, the first thing you see is what to do today: a few things
 </tr>
 </table>
 
-**Your day.** I wanted Sensanium to understand someone's routine, not just their sleep. You can tell it what a normal day looks like: when you get up, when you work or study, how long your commute is and how you travel, and when you go to bed. It never asks where you live or work. It also learns from your own data (your usual bedtime and wake-up time, your most active days, when you tend to check in) and shows what each of those is based on. Then every suggestion gets a time that fits. With four hours on the train, for example, training is capped at 30 minutes near home, the breathing exercise happens on the train, daylight goes at lunch and winding down starts 45 minutes before bed. **Why this?** on each card says why, and **Your day, hour by hour** opens the whole timeline. These are published, tested rules, not a black box. Calendar connection and learning from much more data come later.
+**Your day.** I wanted Sensanium to understand someone's routine, not just their sleep. That's also where some of the suggestions come from: if you usually walk to work and you're well recovered, it suggests cycling instead; if you cycle, a slightly longer route; on an easier day, an easy ride or the bus. You can tell it what a normal day looks like: when you get up, when you work or study, how long your commute is and how you travel, and when you go to bed. It never asks where you live or work. It also learns from your own data (your usual bedtime and wake-up time, your most active days, when you tend to check in) and shows what each of those is based on. Then every suggestion gets a time that fits. With four hours on the train, for example, training is capped at 30 minutes near home, the breathing exercise happens on the train, daylight goes at lunch and winding down starts 45 minutes before bed. **Sensanium Insight** on each card says why, and **Your day, hour by hour** opens the whole timeline. These are published, tested rules, not a black box. Calendar connection and learning from much more data come later.
 
 <p align="center"><img src="docs/screenshots/readme/today-your-day.png" alt="Your day on a work day with 4 hours of travel: wake 05:45, breakfast, train to work 07:00 to 09:00 with a breathing pause on the train, work, daylight at lunch, train home, an easy walk near home at 19:20, wind down 22:15, bed 23:30, and what Sensanium has learned (sample data)" width="275" /></p>
 
-**How you're doing** sits under the plan: a face showing how you are (your mood if you checked in, otherwise how recovered your body looks), a headline and one sentence about your sleep, heart, activity and mood. **See your numbers** opens the rest in a pop-up: five rings for sleep, heart, activity, mind and the plan, your readings and the week so far. The rings only compare you with your own normal, never with a target, and there's no health score.
+**How you're doing** sits at the top: a face showing how you are (your mood if you checked in, otherwise how recovered your body looks), a headline and one sentence about your sleep, heart, activity and mood. **See your numbers** opens the rest in a pop-up: five rings for sleep, heart, activity, mind and the plan, your readings and the week so far. The rings only compare you with your own normal, never with a target, and there's no health score.
 
 <p align="center"><img src="docs/screenshots/readme/your-numbers.png" alt="The See your numbers pop-up: Your day so far with Well recovered and five rings for sleep, heart, activity, mind and plan, then your readings: sleep 7h 25m, bedtime 22:50, HRV 58 ms and resting heart rate 55 bpm, each against your usual (sample data)" width="275" /></p>
 
@@ -245,7 +246,7 @@ This tab used to be called Recovery. For people who aren't quitting anything, th
 
 ### 05. Treatments and Trips
 
-This is the part I'm most excited about. Treatments and wellness trips each have their own tab, and neither one is a catalogue. Something only shows up because your own data points to it, and **Why this?** on the card shows the numbers and the rule. If nothing in your data says you need time away, Trips just says so. Meal ideas are in Today's plan.
+This is the part I'm most excited about. Treatments and wellness trips each have their own tab, and neither one is a catalogue. Something only shows up because your own data points to it, and **Sensanium Insight** on the card shows the numbers and the rule. If nothing in your data says you need time away, Trips just says so. Meal ideas are in Today's plan.
 
 - **Trips** are matched to real places. The data you allow (sleep and bedtime, HRV and resting heart rate, overnight readings, steps and active minutes, daylight, and Mind check-ins) decides why a trip makes sense. Then the app picks where, from 13 types of destination around Europe, based on the season, the activities you like, your goals and, if your readings say take it easy, shorter travel. Each card names the country, the kind of hotel, what to do and why it matches. On the needs-recovery sample day in November, the Black Forest and the Gastein Valley come first (short nights, HRV 21% below normal, close by), then Madeira (not much daylight lately, mild and sunny all year).
 - **Treatments nearby**: a sauna, a massage, thermal baths or a gentle yoga class, matched to the same needs. Sauna and thermal baths are left out on days your readings say take it easy. Each one opens a map search near you. Sensanium doesn't book anything.

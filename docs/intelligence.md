@@ -36,7 +36,7 @@ Check-ins can only make a day easier. Feeling great never overrides data that sa
 
 ## 2b. How you're doing, and your numbers (Today)
 
-Today is built around what to do. It opens with the greeting, the wearable card until one is connected, and then the day's suggestions. Under them, a short **How you're doing** card shows the face, the headline and the summary sentence below, with one button, **See your numbers**. That opens a pop-up with the full card (all the parts below), today's readings against the person's own usual, the week's progress and how it works. **Your day, hour by hour** opens the timeline in a pop-up too (section 2d).
+Today is built around what to do. It opens with the greeting, the wearable card until one is connected, a short **How you're doing** card, and then the day's suggestions. The **How you're doing** card shows the face, the headline and the summary sentence below, with one button, **See your numbers**. That opens a pop-up with the full card (all the parts below), today's readings against the person's own usual, the week's progress and how it works. **Your day, hour by hour** opens the timeline in a pop-up too (section 2d).
 
 The full card sums up the day, using only the person's own data:
 
@@ -87,7 +87,7 @@ A month needs at least 7 days with a value (7 check-ins for Mind rows) to get an
 
 **What the person tells it (optional).** Wake and bed times, the days they work or study, when work starts and ends, how long the commute takes each way and how they travel (train, bus or tram, car, bike, walk). Never where they live or work. It's asked in onboarding (step 3, can be skipped) and changed any time from **Your day** on Today. What they set wins over what was learned.
 
-**Fitting the plan.** Each of today's suggestions gets a time and a place type, shown on its card, and a reason, shown in its **Why this?** pop-up and in the **Your day** timeline:
+**Fitting the plan.** Each of today's suggestions gets a time and a place type, shown on its card, and a reason, shown in its **Sensanium Insight** pop-up and in the **Your day** timeline:
 
 | Suggestion | Work day | Day off |
 |---|---|---|
@@ -136,6 +136,14 @@ A suggestion changed by the guidance shows it as the first piece of evidence ("G
 | Sleep | Keep your usual bedtime | 7-night average of 7 hours or more |
 | Calm | 3-minute breathing pause | Stress 4/5 or more today, on 3 or more of the last 7 days, or a take-it-easier day |
 | Activity | 20 minutes of daylight today (at lunch on a work day) | Daylight over the last 3 days under 30 minutes a day and less than half the usual |
+| Commute | Cycle to work instead of walking | A work day, well recovered, and the person usually walks to work (60 minutes or less) |
+| Commute | Take the longer way to work on your bike (about 10 extra minutes) | A work day, well recovered, and the person usually cycles |
+| Commute | Ride to work at an easy pace, or take the bus or train | A work day, a take-it-easier day, and the person usually cycles |
+| Commute | Get off one stop early and walk the rest (or park about 10 minutes' walk away) | A work day by bus, train or car, not a take-it-easier day, and either well recovered or 20% or more below usual steps yesterday |
+| Sleep | Phone away 30 minutes before bed | Screen time tagged in 3 or more of the last 7 Mind check-ins. When "wind down earlier" also fires, the screen-time data joins that card instead |
+| Calm | Reach out to someone today | Feeling connected rated 2/5 or lower on 3 or more of the last 7 Mind check-ins |
+
+**From the routine.** The commute suggestions use only what the person told Sensanium about their usual day (how they travel and how long it takes, and which days they work), never a place or address. They never appear on a day off, and none of the more-effort ones appear while the person's doctor's guidance leaves out hard training. The evidence shows the commute ("Your commute: 25 min by bike · work day today") next to the readings, and the rule says to travel the usual way if cycling isn't safe or possible.
 
 When the wind-down suggestion fires and bedtime was an hour or more later than usual, the bedtime is shown as extra evidence.
 
@@ -200,7 +208,7 @@ They are ranked like trips (needs covered, then favourite activities and goals) 
 
 Cards are kept simple so people can see what to do at a glance: what to do, when, one plain sentence, ways to do it and a tick. The numbers are one tap away:
 
-- **Why this?** opens a pop-up with when it fits the day and why, each data point with its comparison and source (for example "HRV: 58 ms · 12% above your 14-day average (Sample data)"), then the rule that fired. The same pop-up is on Today, Fitness, Treatments and Trips cards.
+- **Sensanium Insight** opens a pop-up with when it fits the day and why, each data point with its comparison and source under "Based on your data" (for example "HRV: 58 ms · 12% above your 14-day average (Sample data)"), then the rule under "How it was worked out". The same pop-up is on Today, Fitness, Treatments and Trips cards.
 - **Sample data** is always labelled "Sample data · fictional readings, not yours". Evidence from sample check-ins says "Sample data", never "Your check-in".
 
 **Sample data across the app:** one switch turns it on for every tab. It holds about four months of fictional readings, Mind check-ins with tags and goals, reflections, ticked-off suggestions and a journey with urge check-ins. The last 14 days are fixed so the two scenarios behave as described; older days follow a slow trend (well recovered: more sleep and steps over the months; needs recovery: a good start, then a slide in the last weeks). While it's on, a banner shows on every tab, and anything the person changes stays in the sample and disappears when it's turned off. Their own data is untouched, isn't mixed with the sample, and is the only thing in "Copy my data".
