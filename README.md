@@ -508,7 +508,7 @@ The plan is for the public beta to be **ready to download in spring 2027** on iP
 
 ### Path to €1B
 
-Next to the careful base case, the deck and financial plan show an **upside scenario**: the same first two years, then three levers from Year 3. Trips and partner-venue treatments become the main business, Sensanium opens in 14 EU countries, and employers and insurers pay for their staff. That reaches about **€146M revenue in Year 7**, worth about **€1B** at 7× revenue, on €34M raised, but only if far more members keep paying than is usual today. Each funding round has a gate it must pass first. Details: [Path to €1B](docs/financial-plan.md#path-to-1b-upside-scenario).
+Next to the careful base case, the deck and financial plan now show an upside scenario. The first two years are the same. From Year 3, three levers take over: trips and partner-venue treatments become the main business, Sensanium opens in 14 EU countries, and employers and insurers pay for their staff. That reaches about €146M revenue in Year 7, worth about €1B at 7× revenue, on €34M raised. It only works if far more members keep paying than is usual today. Each funding round has a gate it must pass first. Details: [Path to €1B](docs/financial-plan.md#path-to-1b-upside-scenario).
 
 ### Use of the €300k
 
