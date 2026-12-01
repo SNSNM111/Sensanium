@@ -37,6 +37,7 @@ An AI guide answers your questions, and every suggestion shows the data and the 
 
 Since the last update I've added:
 
+- **Your readings in colour.** On Health, every reading now has its own tile and its own colour: indigo for sleep, rose for HRV, sage for steps, gold for daylight and so on. Each tile shows the number, a small line of your last 7 days and how today compares with your own usual. Sleep is the big tile at the top.
 - **A calmer, more refined look.** Titles are now in an elegant serif, the colours are warm ivory and champagne on a deep evening tone, and the glass is finer. The main button on each screen is a soft ivory, small labels are spaced capitals, and screens fade into each other. I wanted it to feel like a place you're glad to open, quietly.
 - **Something good this week.** On Today, after your plan, there's now one thing worth booking: a treatment at a partner venue near you, or a trip. It only shows if you let your data choose, and your doctor's guidance still applies. Never more than one.
 - **Your bookings.** Treatments, stays and sessions are in one list now, with their status and Book again. The day after a treatment, the app asks "How was it?". Your rating stays private. I only use it to pick better partners.
@@ -208,15 +209,15 @@ If you want, the check-in goes further: how rested, focused and connected you fe
 
 ### 03. Health and Fitness: context, not a verdict
 
-I want wearables to help people see changes compared with their own normal. Right now the app shows values people type in themselves, or clearly labelled sample data. The wellbeing snapshot is one card with a row per reading, grouped into sleep, heart, activity, overnight and how you feel, each compared with your own usual. Anything without a value is listed in one short line at the bottom instead of showing empty boxes. Live data, proper baselines and real device permissions still need to be built and tested.
+I want wearables to help people see changes compared with their own normal. Right now the app shows values people type in themselves, or clearly labelled sample data. Every reading has its own tile in its own colour, with the number, a small line of the last 7 days and how it compares with your own usual. Sleep is the wide tile at the top, then the rest in pairs. Anything without a value is listed in one short line underneath instead of an empty tile. Live data, proper baselines and real device permissions still need to be built and tested.
 
-The snapshot also covers bedtime, active minutes, overnight breathing rate, skin temperature and daylight. Each one is compared only with your own normal, and only used if you switch it on.
+The tiles also cover bedtime, active minutes, overnight breathing rate, skin temperature and daylight. Each one is compared only with your own normal, and only used if you switch it on.
 
 **Your last 3 months** on Health compares your months. You get one plain sentence, then a table of sleep, bedtime, HRV, resting heart rate, steps, active minutes, daylight, mood, high-stress days and suggestions done, each against your earliest month. Small differences show as "same". There's no score, and the card says clearly that a trend can't tell you whether you're ill or why a number changed.
 
 <table>
 <tr>
-<td align="center" width="50%"><img src="docs/screenshots/readme/health-new-signals.png" alt="Wellbeing snapshot as one card with grouped rows: sleep 5h 40m, bedtime 00:35 92 minutes later than usual, HRV 41 ms 21% below the 14-day average, resting heart rate, steps, active minutes, daylight, breathing rate and skin temperature (sample data)" width="260" /><br/><sub>The snapshot: one card, each reading against your usual · sample data</sub></td>
+<td align="center" width="50%"><img src="docs/screenshots/readme/health-tiles.png" alt="Health: each reading as its own coloured tile. Sleep 5h 40m in indigo with a 7-day line, then bedtime 00:35 in plum, HRV 41 ms in rose, resting heart rate 63 bpm in garnet and steps 4,200 in sage, each with how it compares with your usual (sample data)" width="260" /><br/><sub>Each reading in its own colour, against your usual · sample data</sub></td>
 <td align="center" width="50%"><img src="docs/screenshots/readme/today-overnight-signal.png" alt="Take it easier today, with HRV, resting heart rate, sleep, steps and an overnight breathing rate 2.1 above usual (sample data)" width="260" /><br/><sub>An overnight reading can make a day easier</sub></td>
 </tr>
 <tr>
