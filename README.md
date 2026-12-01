@@ -37,12 +37,13 @@ An AI guide answers your questions, and every suggestion shows the data and the 
 
 Since the last update I've added:
 
+- **Quieter photos.** I replaced the photos across the app with a calmer set: minimal architecture, rooms with a view, Nordic landscapes and fine-dining plates. Every trip now has its own photo, and so do the treatments, the meals and the trainer card on Fitness. They come from Pexels, which allows commercial use, and the photographers are credited in the app.
 - **Type that feels like the logo.** The titles and text are now rounded, like the Sensanium wordmark, so the whole app feels like one thing.
-- **Five backgrounds.** In your profile you can choose the scene behind every screen: three dusk photos (a lake, a pier and a misty lake) and two drawn ones. Aura is soft clouds of colour. Dream is a cartoon-style landscape in gradients, with rolling hills, round trees, a low moon and stars.
+- **Five backgrounds.** In your profile you can choose the scene behind every screen: three dusk photos (mountains over a lake, a fjord and misty blue hills) and two drawn ones. Aura is soft clouds of colour. Dream is a cartoon-style landscape in gradients, with rolling hills, round trees, a low moon and stars.
 - **Your own photo.** You can add a photo of yourself. It sits next to your name when you open the app, in the corner of every screen and at the top of your profile. Only you see it. It's never sent with a request, to the AI or to anyone else.
 - **A new guided breathing.** One large card that glows. The glow swells as you breathe in and softens as you breathe out, and the seconds count down in the middle. Swipe between three rhythms, each in its own colour: Calm, Box and Wind down. Pick 1, 3 or 5 minutes.
 - **Your readings in colour.** On Health, every reading now has its own tile of tinted glass in its own colour, with the background showing softly through: indigo for sleep, rose for HRV, sage for steps, gold for daylight and so on. Each tile shows the number, a small line of your last 7 days and how today compares with your own usual. Sleep is the big tile at the top.
-- **A calmer, more refined look.** Titles are now in an elegant serif, the colours are warm ivory and champagne on a deep evening tone, and the glass is finer. The main button on each screen is a soft ivory, small labels are spaced capitals, and screens fade into each other. I wanted it to feel like a place you're glad to open, quietly.
+- **A calmer, more refined look.** The colours are warm ivory and champagne on a deep evening tone, and the glass is finer. The main button on each screen is a soft ivory, small labels are spaced capitals, and screens fade into each other. I wanted it to feel like a place you're glad to open, quietly.
 - **Something good this week.** On Today, after your plan, there's now one thing worth booking: a treatment at a partner venue near you, or a trip. It only shows if you let your data choose, and your doctor's guidance still applies. Never more than one.
 - **Your bookings.** Treatments, stays and sessions are in one list now, with their status and Book again. The day after a treatment, the app asks "How was it?". Your rating stays private. I only use it to pick better partners.
 - **Where you live.** The app asks for your country and city, never your address. Bookings open country by country, starting with the Netherlands and Berlin. Everywhere else the app still works, and you can leave an email to hear when bookings open. It's in English for now. German and Dutch are being translated.
@@ -71,7 +72,7 @@ Since the last update I've added:
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="docs/screenshots/readme/today-photo.png" alt="Today with your own photo next to Good afternoon, Sam, and the same photo in the profile button at the top right (sample photo)" width="220" /><br/><sub>Your photo, next to your name</sub></td>
+<td align="center" width="33%"><img src="docs/screenshots/readme/today-photo.png" alt="Today with your own photo next to Good evening, Sam, and the same photo in the profile button at the top right (sample photo)" width="220" /><br/><sub>Your photo, next to your name</sub></td>
 <td align="center" width="33%"><img src="docs/screenshots/readme/profile-photo.png" alt="Your profile: a large photo with an edit badge next to the name Sam, and Change photo (sample photo)" width="220" /><br/><sub>At the top of your profile</sub></td>
 <td align="center" width="33%"><img src="docs/screenshots/readme/photo-sheet.png" alt="Your photo: only you see it, in the app; it's never sent with a request, to Ask, or to anyone else; Choose a photo, Take a photo, Remove photo" width="220" /><br/><sub>Only you see it</sub></td>
 </tr>
@@ -79,10 +80,10 @@ Since the last update I've added:
 
 <table>
 <tr>
-<td align="center" width="25%"><img src="docs/screenshots/readme/backgrounds.png" alt="Your background in the profile: five choices, Dusk, Pier, Mist, Aura and Dream, with Dream selected" width="190" /><br/><sub>Choose your background</sub></td>
+<td align="center" width="25%"><img src="docs/screenshots/readme/backgrounds.png" alt="Your background in the profile: five choices, Dusk, Fjord, Mist, Aura and Dream, with Dusk selected" width="190" /><br/><sub>Choose your background</sub></td>
 <td align="center" width="25%"><img src="docs/screenshots/readme/background-dream.png" alt="Dream: a cartoon-style gradient landscape with rolling purple hills, round trees, a low moon and stars behind the Where do you live step" width="190" /><br/><sub>Dream</sub></td>
 <td align="center" width="25%"><img src="docs/screenshots/readme/background-aura.png" alt="Aura: soft clouds of mauve, rose, indigo and peach behind Today" width="190" /><br/><sub>Aura</sub></td>
-<td align="center" width="25%"><img src="docs/screenshots/readme/background-pier.png" alt="Pier: a violet sunset over a wooden pier behind Today" width="190" /><br/><sub>Pier</sub></td>
+<td align="center" width="25%"><img src="docs/screenshots/readme/background-fjord.png" alt="Fjord: blue mountains over still water at dusk behind Today" width="190" /><br/><sub>Fjord</sub></td>
 </tr>
 </table>
 
@@ -260,6 +261,8 @@ The tiles also cover bedtime, active minutes, overnight breathing rate, skin tem
 
 <p align="center"><img src="docs/screenshots/readme/fitness.png" alt="Fitness: today's training, an easy walk or gentle stretching at 19:20 for 20 minutes near home because of 4 hours of travel by train, then the active week (sample data)" width="260" /><br/><sub>Today's training, fitted around a long commute · sample data</sub></p>
 
+<p align="center"><img src="docs/screenshots/readme/fitness-trainer.png" alt="Places to train on Fitness: gyms, running tracks, pools, yoga studios and more, then Train with a trainer with a photo of a calm gym with a view, sample profiles for now, and Find a trainer" width="260" /><br/><sub>Places to train and trainers by the hour</sub></p>
+
 **Your doctor's guidance.** After an injury, an illness or surgery, or during pregnancy, a doctor might tell you to avoid certain things for a while. On Health you can tick them: hard training, running and jumping, sauna and thermal baths, cold water, massage, or long trips and flights. You choose how long it applies (2 weeks, 6 weeks, 3 months, a date, or until you remove it). From then on the app leaves those things out. A good day gets a moderate session instead of a hard one, treatments and trip activities skip heat, cold or massage, and trips stay close enough to reach without flying. Each changed suggestion shows the guidance first, like "Guidance: no hard training · until 7 Jan". The app only keeps the ticks and the date, never the reason, and it doesn't check or interpret what you entered. There are quick presets, but they only tick the usual boxes, and you adjust them to what your doctor actually said.
 
 **Your body.** Next to your weight you can log body fat, lean mass and waist, for example from a smart scale, and add your height for BMI. Each shows how it compares with about 8 weeks ago. BMI is shown as a number, with the ranges the WHO uses as general information; the app never labels you and never uses BMI for suggestions. If you switch on **Use my body measurements for suggestions**, your own trends can shape training: when lean mass is 1 kg or more lower than about 8 weeks ago, strength comes first on days that suit effort, and if your goal is to lose weight and body fat has gone up, there's a short walk after dinner. Hiding your weight turns all of this off.
@@ -354,8 +357,8 @@ Matched trips and treatments stay hidden until you let your data choose, and tre
 
 <table>
 <tr>
-<td align="center" width="50%"><img src="docs/screenshots/readme/treatments.png" alt="Treatments: Your bookings at the top, then matched to you today, a gentle yoga class, with Book with a partner and Find one nearby (sample data)" width="260" /><br/><sub>Treatments, matched to your data · sample data</sub></td>
-<td align="center" width="50%"><img src="docs/screenshots/readme/trips.png" alt="Wellness trips: places your data points to, with the Wellness fund showing a massage reached (sample data)" width="260" /><br/><sub>Wellness trips and the Wellness fund · sample data</sub></td>
+<td align="center" width="50%"><img src="docs/screenshots/readme/treatments.png" alt="Treatments: Your bookings at the top, then matched to you today, a massage, with a photo of a rolled towel and a candle, Book with a partner and Find one nearby (sample data)" width="260" /><br/><sub>Treatments, matched to your data · sample data</sub></td>
+<td align="center" width="50%"><img src="docs/screenshots/readme/trips.png" alt="Wellness trips: places your data points to, with the Wellness fund for a weekend away, 288 euros set aside of 450 (sample data)" width="260" /><br/><sub>Wellness trips and the Wellness fund · sample data</sub></td>
 </tr>
 </table>
 
@@ -369,7 +372,7 @@ Matched trips and treatments stay hidden until you let your data choose, and tre
 
 <table>
 <tr>
-<td align="center" width="50%"><img src="docs/screenshots/readme/today-something-good.png" alt="Today: Something good this week, a gentle yoga class at a sample venue in Amsterdam West, about 18 euros per person as an example price, with Request a booking and the 15% commission line, and How was it? for a sauna session below (sample data)" width="260" /><br/><sub>Something good this week · sample data</sub></td>
+<td align="center" width="50%"><img src="docs/screenshots/readme/today-something-good.png" alt="Today: Something good this week, a massage at Calm Hands Massage Studio, a sample venue in Amsterdam Centrum, about 75 euros per person as an example price, included by an example employer, with Request a booking and the 15% commission line, and How was it? for a sauna session below (sample data)" width="260" /><br/><sub>Something good this week · sample data</sub></td>
 <td align="center" width="50%"><img src="docs/screenshots/readme/your-bookings.png" alt="Your bookings: a confirmed yoga class, a sauna session marked done with How was it? from 1 to 5, and a stay inquiry for Madeira marked sent" width="260" /><br/><sub>Your bookings, with a private How was it?</sub></td>
 </tr>
 </table>
@@ -392,7 +395,7 @@ Matched trips and treatments stay hidden until you let your data choose, and tre
 
 **Request a personalised stay.** Every trip, stay or day out has a button for a short concierge request. You pick where (or "surprise me"), a budget, how long, a rough date, who's coming and what you want arranged: just the stay, the stay plus activities, or everything. You add notes and contact details, agree to be contacted, check it and send it. The request only contains your answers. The health data behind the suggestion is included only if you choose, and Journey data never is. There's no automatic booking and no partner inventory yet. Every request is handled personally.
 
-**Madeira has a photo gallery.** Five real photos of the island (the Porto Moniz coast and rock pools, the laurel forest at Fanal, the coastal path near Boaventura, and Ponta de São Lourenço) and one photo of the kind of room the concierge looks for, marked as illustrative. Each photo credits its photographer and licence. They're free-licence photos from Wikimedia Commons and Unsplash, not taken from any hotel's website. Real hotel photos will come from partner hotels once they've signed and agreed.
+**Madeira has a photo gallery.** Five real photos of the island (the Porto Moniz coast and rock pools, the laurel forest at Fanal, the coastal path near Boaventura, and Ponta de São Lourenço) and one photo of the kind of room the concierge looks for, marked as illustrative. Each photo credits its photographer and licence. The island photos are from Wikimedia Commons and the room is from Pexels, all free licences, none taken from a hotel's website. Real hotel photos will come from partner hotels once they've signed and agreed.
 
 <table>
 <tr>
@@ -400,7 +403,7 @@ Matched trips and treatments stay hidden until you let your data choose, and tre
 <td align="center" width="50%"><img src="docs/screenshots/readme/explore-meals-trips.png" alt="Regular mealtimes matched to two strong-urge days, and a restful stay matched to five short nights" width="260" /><br/><sub>Meals and stays, each with the data behind it · sample data</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="docs/screenshots/readme/trip-black-forest.png" alt="Black Forest, Germany: a family-run spa hotel, forest walks and thermal baths, matched to rest and an easy pace because of 5 short nights and a late bedtime (sample data)" width="260" /><br/><sub>A matched place: stay, things to do, why it matches</sub></td>
+<td align="center" width="50%"><img src="docs/screenshots/readme/trip-black-forest.png" alt="Black Forest, Germany, with a photo of misty pines: a family-run spa hotel, forest walks and thermal baths, and why it matches you: rest, an easy pace, your goal to sleep better and vegetarian food (sample data)" width="260" /><br/><sub>A matched place: stay, things to do, why it matches</sub></td>
 <td align="center" width="50%"><img src="docs/screenshots/readme/trip-madeira.png" alt="Madeira, Portugal, photo 1 of 6: the Porto Moniz coast, with arrows to swipe, the photographer and licence, then a quinta guesthouse, levada walks and coastal hikes (sample data)" width="260" /><br/><sub>A different day, a different place</sub></td>
 </tr>
 <tr>
@@ -409,7 +412,7 @@ Matched trips and treatments stay hidden until you let your data choose, and tre
 </tr>
 </table>
 
-<p align="center"><img src="docs/screenshots/readme/madeira-room.png" alt="Madeira, photo 6 of 6: the kind of room, illustrative, a calm bedroom with white linen and a cup by the bed, credited David Mao, Unsplash" width="260" /><br/><sub>Photo 6 of 6: the kind of room · illustrative</sub></p>
+<p align="center"><img src="docs/screenshots/readme/madeira-room.png" alt="Madeira, photo 6 of 6: the kind of room, illustrative, a calm bedroom looking out over water and mountains, credited Pexels" width="260" /><br/><sub>Photo 6 of 6: the kind of room · illustrative</sub></p>
 
 ### 06. Professional support: doctors, trainers and psychologists
 

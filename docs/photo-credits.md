@@ -1,44 +1,46 @@
 # Photo credits
 
-Trip photos are illustrative: they show the kind of place, not necessarily the destination itself.
+Trip and treatment photos are illustrative: they show the kind of place or treatment, not a specific venue or hotel, and are labelled "Illustrative photo" in the app.
 
-Unless listed under the Madeira gallery below, photos are from [Unsplash](https://unsplash.com), downloaded through [Lorem Picsum](https://picsum.photos), and used under the [Unsplash License](https://unsplash.com/license): free to use, including commercially, without permission. Attribution isn't required, but we credit the photographers here and in the app (Profile › Photo credits).
+Unless listed under the Madeira gallery below, photos are from [Pexels](https://www.pexels.com) and used under the [Pexels License](https://www.pexels.com/license/): free to use, including commercially, and to modify, without permission. Attribution isn't required, but we credit the photographers where Pexels names them, here and in the app (Profile › Photo credits). Some are cropped and resized.
 
 | File | Used for | Photographer | Original |
 |---|---|---|---|
-| `app/assets/images/scene_lake.jpg` | App background | Federico Bottos | https://unsplash.com/photos/11H1SSVcIxc |
-| `app/assets/images/welcome_pier.jpg` | Welcome screen | Stefanus Martanto Setyo Husodo | https://unsplash.com/photos/GKR1tBkmW3M |
-| `app/assets/images/auth_lake.jpg` | Sign-in screen | Ales Krivec | https://unsplash.com/photos/HkTMcmlMOUQ |
-| `app/assets/images/meal_protein.jpg` | Explore: protein bowl (cropped to fill the card) | Monstruo Estudio | https://unsplash.com/photos/lQy6mHZ7fYk |
-| `app/assets/images/meal_oats.jpg` | Explore: steady-energy breakfast (cropped to fill the card) | Jeffrey Deng | https://unsplash.com/photos/h6t2dbYgDuc |
-| `app/assets/images/meal_bowl.jpg` | Explore: warm, simple dinner | Webvilla | https://unsplash.com/photos/hv1MrBzGGNY |
-| `app/assets/images/meal_regular.jpg` | Explore: regular mealtimes | Breather | https://unsplash.com/photos/DEdM9Vs6s8w |
-| `app/assets/images/retreat_water.jpg` | Explore: restful stay | Ales Krivec | https://unsplash.com/photos/DgtRKZOOE0w |
-| `app/assets/images/retreat_mountain.jpg` | Explore: screen-free pause | Stephy Pariande | https://unsplash.com/photos/nDqA4d5NL0k |
-| `app/assets/images/retreat_active.jpg` | Explore: active weekend | Stefan Kunze | https://unsplash.com/photos/_SmZSuZwkHg |
-| `app/assets/images/retreat_structured.jpg` | Explore: quiet countryside retreat | Philipp Reiner | https://unsplash.com/photos/qPJ6eRAMmCM |
-| `app/assets/images/day_milestone.jpg` | Explore: milestone day | Roberto Nickson | https://unsplash.com/photos/7BjmDICVloE |
-| `app/assets/images/plan_training.jpg` | Today's plan: training | Jake Hills | https://unsplash.com/photos/bt-Sc22W-BE |
-| `app/assets/images/plan_moderate.jpg` | Today's plan: run or ride | Sébastien Marchand | https://unsplash.com/photos/EeEx8zpOESA |
-| `app/assets/images/plan_walk.jpg` | Today's plan: walk, light day | Taylor Jacobs | https://unsplash.com/photos/J1EM-LnV-Eg |
-| `app/assets/images/plan_winddown.jpg` | Today's plan: wind down | David Mao | https://unsplash.com/photos/m0l5J8Lqnzo |
-| `app/assets/images/plan_bedtime.jpg` | Today's plan: bedtime | Sonja Langford | https://unsplash.com/photos/eIkbSc3SDtI |
-| `app/assets/images/plan_calm.jpg` | Today's plan: breathing, yoga, swim | Julia Caesar | https://unsplash.com/photos/DpoMKEARZe4 |
-| `app/assets/images/plan_daylight.jpg` | Today's plan: daylight | Morgan Sessions | https://unsplash.com/photos/TS2UKluECVE |
-| `app/assets/images/trip_forest.jpg` | Escapes trip: Black Forest (illustrative) | Paul Jarvis | https://unsplash.com/photos/9702xTENR-M |
-| `app/assets/images/trip_fjord.jpg` | Escapes trip: Western fjords (illustrative) | Alexey Topolyanskiy | https://unsplash.com/photos/-oWyJoSqBRM |
-| `app/assets/images/trip_highlands.jpg` | Escapes trip: Scottish Highlands (illustrative) | Andrew Ridley | https://unsplash.com/photos/Kt5hRENuotI |
-| `app/assets/images/trip_surf.jpg` | Escapes trip: Portugal's southwest coast (illustrative) | Joschko Hammermann | https://unsplash.com/photos/eHtM8lZrU2A |
-| `app/assets/images/trip_palms.jpg` | Escapes trip: La Palma (illustrative) | Thomas Lefebvre | https://unsplash.com/photos/V63oM8OPJSo |
-| `app/assets/images/trip_thermal.jpg` | Escapes trip: Gastein Valley (illustrative) | Jeff Sheldon | https://unsplash.com/photos/jTeQavJjBDs |
-| `app/assets/images/trip_oldtown.jpg` | Escapes trip: Porto (illustrative) | Linh Nguyen | https://unsplash.com/photos/agkblvPff5U |
-| `app/assets/images/treat_massage.jpg` | Escapes treatment: massage (illustrative) | Carli Jean | https://unsplash.com/photos/15YDf39RIVc |
-| `app/assets/images/treat_sauna.jpg` | Escapes treatment: sauna (illustrative) | Vee O | https://unsplash.com/photos/hGO27G5tZJ8 |
-| `app/assets/images/madeira_room.jpg` | Escapes trip: Madeira, "the kind of room" (illustrative) | David Mao | https://unsplash.com/photos/m0l5J8Lqnzo |
+| `app/assets/images/scene_dusk.jpg` | Background: Dusk | eberhard grossgasteiger | https://www.pexels.com/photo/silhouette-of-mountain-near-body-of-water-1301976/ |
+| `app/assets/images/scene_fjord.jpg` | Background: Fjord | Pexels contributor | https://www.pexels.com/photo/a-mountain-range-during-blue-hour-7677713/ |
+| `app/assets/images/scene_mist.jpg` | Background: Mist | Daniel Torobekov | https://www.pexels.com/photo/foggy-blue-mountains-10471895/ |
+| `app/assets/images/welcome_water.jpg` | Welcome | Francesco Ungaro | https://www.pexels.com/photo/concrete-wave-breaker-reflecting-in-water-8797655/ |
+| `app/assets/images/treat_thermal.jpg` | Treatment: thermal bath, spa day (illustrative) | Barnabas Davoti | https://www.pexels.com/photo/a-hot-tub-with-a-view-of-a-forest-and-a-mountain-range-14436987/ |
+| `app/assets/images/treat_sauna.jpg` | Treatment: sauna (illustrative) | Pexels contributor | https://www.pexels.com/photo/elegant-nordic-sauna-with-modern-electric-heater-31092895/ |
+| `app/assets/images/treat_massage.jpg` | Treatment: massage (illustrative) | Marine Fougère | https://www.pexels.com/photo/cozy-spa-massage-table-with-candle-and-decor-35884499/ |
+| `app/assets/images/treat_swim.jpg` | Treatment: swim, pool (illustrative) | Pexels contributor | https://www.pexels.com/photo/an-infinity-pool-under-the-cloudy-sky-8110136/ |
+| `app/assets/images/treat_yoga.jpg` | Treatment: yoga (illustrative) | Pexels contributor | https://www.pexels.com/photo/a-shot-from-behind-of-a-female-sitting-and-looking-at-mountain-peak-10257137/ |
+| `app/assets/images/treat_cold.jpg` | Treatment: cold plunge (illustrative) | Pexels contributor | https://www.pexels.com/photo/tranquil-snowy-lake-with-mist-and-cabin-30747007/ |
+| `app/assets/images/plan_studio.jpg` | Plan: yoga or pilates studio | Pexels contributor | https://www.pexels.com/photo/spacious-room-with-white-walls-and-panoramic-windows-7031616/ |
+| `app/assets/images/plan_gym.jpg` | Plan: gym | Max Vakhtbovych | https://www.pexels.com/photo/bike-machine-placed-near-panoramic-windows-of-contemporary-gym-7031709/ |
+| `app/assets/images/trainer.jpg` | Fitness: train with a trainer | Max Vakhtbovych | https://www.pexels.com/photo/interior-of-modern-fitness-club-with-various-machines-and-equipment-7031705/ |
+| `app/assets/images/room_view.jpg` | Stay: the kind of room (illustrative) | Pexels contributor | https://www.pexels.com/photo/serene-hotel-room-with-mountain-view-30835932/ |
+| `app/assets/images/meal_protein.jpg` | Meal: protein-rich bowl | Pexels contributor | https://www.pexels.com/photo/salad-healthy-vegetables-vegan-69482/ |
+| `app/assets/images/meal_oats.jpg` | Meal: steady-energy breakfast | Pexels contributor | https://www.pexels.com/photo/healthy-breakfast-bowl-with-oats-and-berries-33103094/ |
+| `app/assets/images/meal_bowl.jpg` | Meal: warm, simple dinner | Pexels contributor | https://www.pexels.com/photo/elegant-fine-dining-plated-gourmet-dishes-30469688/ |
+| `app/assets/images/meal_regular.jpg` | Meal: regular mealtimes | Pexels contributor | https://www.pexels.com/photo/elegant-minimalist-table-setting-with-candles-39238777/ |
+| `app/assets/images/place_black_forest.jpg` | Trip: Black Forest (illustrative) | eberhard grossgasteiger | https://www.pexels.com/photo/photo-of-foggy-forest-1367192/ |
+| `app/assets/images/place_gastein.jpg` | Trip: Gastein Valley (illustrative) | Pexels contributor | https://www.pexels.com/photo/village-in-valley-with-snowy-mountains-in-sunny-winter-day-4311152/ |
+| `app/assets/images/place_lake_bled.jpg` | Trip: Lake Bled (illustrative) | Pexels contributor | https://www.pexels.com/photo/red-and-brown-house-and-body-of-water-547125/ |
+| `app/assets/images/place_dolomites.jpg` | Trip: Dolomites (illustrative) | Willian Justen de Vasconcellos | https://www.pexels.com/photo/the-dolomites-italy-with-clouds-and-fog-28127048/ |
+| `app/assets/images/place_provence.jpg` | Trip: Provence (illustrative) | Andrea Gambirasio | https://www.pexels.com/photo/lavender-fields-at-sunset-in-provence-32992520/ |
+| `app/assets/images/place_la_palma.jpg` | Trip: La Palma (illustrative) | Pexels contributor | https://www.pexels.com/photo/volcano-mountain-on-horizon-15173325/ |
+| `app/assets/images/place_sw_portugal.jpg` | Trip: southwest coast of Portugal (illustrative) | Rodrigo Curi | https://www.pexels.com/photo/aerial-view-of-sagres-fortress-in-portugal-20117918/ |
+| `app/assets/images/place_crete.jpg` | Trip: Crete (illustrative) | Nichita Grimovici | https://www.pexels.com/photo/sea-shore-off-the-coast-of-crete-24035670/ |
+| `app/assets/images/place_douro.jpg` | Trip: Porto and the Douro valley (illustrative) | Pexels contributor | https://www.pexels.com/photo/grapevines-on-the-vineyard-10969992/ |
+| `app/assets/images/place_finnish_lake.jpg` | Trip: Finnish Lakeland (illustrative) | Paul Lichtblau | https://www.pexels.com/photo/calm-lake-near-green-trees-under-the-sky-13952221/ |
+| `app/assets/images/place_fjords.jpg` | Trip: Western fjords (illustrative) | Pexels contributor | https://www.pexels.com/photo/preikestolen-cliff-norway-10643915/ |
+| `app/assets/images/place_highlands.jpg` | Trip: Scottish Highlands (illustrative) | Pexels contributor | https://www.pexels.com/photo/scenic-view-of-talisker-bay-landscape-in-scotland-34650936/ |
+| `app/assets/images/day_milestone.jpg` | Trip: milestone day out (illustrative) | Pexels contributor | https://www.pexels.com/photo/serene-lakeside-bench-overlooking-lake-como-34635717/ |
 
 ## Madeira gallery (Wikimedia Commons)
 
-The Madeira trip card has a gallery of real photos of the island from [Wikimedia Commons](https://commons.wikimedia.org), each under the Creative Commons licence named. They are **cropped to 3:2 and resized**; the cropped versions are shared under the same licence. The card shows each photographer and licence with the photo, and Profile › Photo credits lists them too. The room photo above is illustrative: it shows the kind of room, not a partner hotel.
+The Madeira trip card has a gallery of real photos of the island from [Wikimedia Commons](https://commons.wikimedia.org), each under the Creative Commons licence named. They are **cropped to 3:2 and resized**; the cropped versions are shared under the same licence. The card shows each photographer and licence with the photo, and Profile › Photo credits lists them too. The room photo in the gallery (`room_view.jpg`, above) is illustrative: it shows the kind of room, not a partner hotel.
 
 | File | Shows | Photographer | Licence | Original |
 |---|---|---|---|---|
