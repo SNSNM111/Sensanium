@@ -24,6 +24,8 @@ The **Wellness fund** isn't health data and isn't used for suggestions: it's a g
 
 **Weight** (Fitness) is health data, so tracking is off until the person turns it on, with a clear note that it's only shown back to them and never used for suggestions, and a way to stop and delete every entry. It can also be hidden everywhere, for people for whom seeing it doesn't feel good. **Your routine** (wake and bed times, work hours, commute length and how they travel) is personal but not health data; it never includes a place or address.
 
+**Body measurements** (Fitness): height, and on each day's entry body fat, lean mass and waist next to the weight. They are health data, so they follow weight tracking (off until turned on, can be hidden or deleted) and shape suggestions only with their own switch, **Use my body measurements for suggestions**, which is off by default. BMI is calculated from height and shown as a number with general information; Sensanium never labels the person or uses BMI for suggestions.
+
 **Things the person asks Sensanium to leave out** (Health). These are health information the person enters, used only to leave things out of suggestions:
 
 - **Doctor's guidance**: ticks for hard training, running and jumping, sauna and thermal baths, cold water, massage, and long trips or flights, with an optional last day. No reason, condition or free text is stored; the database rejects anything but the ticks and a date. Sensanium doesn't check or interpret it.
@@ -67,7 +69,7 @@ How consent works in the app:
 | Data minimisation | Daily values only; trips, treatments and Journey data only with their own switches; Recovery notes never read | In the app |
 | Access and portability | **Data & consent › Copy my data** gives everything held about the person as JSON | In the app |
 | Erasure | **Profile › Delete my data**; the backend deletes every row the person owns | In the app and backend |
-| Sharing with professionals | Each professional is a separate controller; wellbeing and Recovery summaries go only if ticked; Recovery only to a psychologist; never notes | In the app and backend |
+| Sharing with professionals | Each professional is a separate controller; wellbeing and Recovery summaries go only if ticked; Recovery only to an addiction psychologist, never to other psychologists; never notes | In the app and backend |
 | Security | Row-level security so each person can only read their own rows; server-only writes for requests and wearable data | In the backend (tested) |
 | Location | Sensanium never reads location. The support-group finder and "Order nearby" open a map search in the person's own maps app, which uses their location there | In the app |
 | AI | Health, Mind and Recovery data are never sent to Ask Sensanium: only what the person types in the chat. The chat says it's an AI and who processes the question (OpenAI through Sensanium's server in the app; Claude by Anthropic on the visitor's own Claude account in the web preview), as the EU AI Act's transparency rules require from 2 August 2026 | In the app |

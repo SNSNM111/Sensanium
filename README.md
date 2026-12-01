@@ -26,10 +26,14 @@ Since the last update I've added:
 
 - **A simpler Today.** How you're doing in one line at the top, then what to do today, in big, simple cards. The numbers and the reasons are still there, one tap away, under **Sensanium Insight** and **See your numbers**.
 - **Suggestions from your routine.** On a good day, cycle to work instead of walking or take the longer way on your bike. On a quiet day, get off a stop early. On an easier day, ride gently. Plus a phone-free half hour before bed and reaching out to someone, when your check-ins point to them.
+- **Your week, on Mind.** A face and one line at the top, like "You're doing great: your mood averaged 4.0 this week, up from 3.6 the week before", from your own check-ins.
+- **Your body, on Fitness.** Log body fat, lean mass and waist next to your weight, and add your height for BMI. If you switch it on, lean mass and body fat trends shape your training: when lean mass drops, strength comes first.
+- **Two kinds of psychologist.** Psychologists for everyday mental wellbeing and therapy on Mind, and addiction psychologists on Journey. Only addiction psychologists can ever receive Journey data.
+- **Photos that fill the screen.** Every treatment has its own photo, and the meal photos no longer have white edges.
 - **Doctor's guidance.** If your doctor told you to avoid something for a while, like hard training, running, the sauna, cold water, massage or flying, you can tick it on Health and give it an end date. The app leaves those things out and tells you why. It only keeps the ticks, not the reason.
 - **Allergies.** You pick from the 14 allergens that EU food labels have to list, and the recipes in the app warn you and suggest a swap.
 - **Weight and medicines.** You can hide your weight completely. If a medicine changes your heart rate, you can switch heart data off.
-- **Doctors and psychologists.** Short "talk to a doctor" and "talk to an addiction psychologist" cards, plus two pages on the EU rules behind them.
+- **Doctors and psychologists.** Short "talk to a doctor", "talk to a psychologist" and "talk to an addiction psychologist" cards, plus pages on the EU rules behind them.
 - **Fitness and Treatments** now have their own tabs, and the daily plan fits around your day: when you wake up, work, commute and go to bed.
 - **Wellness fund.** Put money aside in your own account for a massage, a spa day or a trip.
 - **Wearable first.** Connecting a wearable is now the first step after sign-up.
@@ -62,14 +66,14 @@ It's early. What you see here is a prototype I'm designing and testing, not a fi
 ## A first look
 
 <p align="center">
-  <img src="docs/screenshots/readme/today-plan-first.png" alt="Today opens with Tailored to you today: a strength session at the gym at 18:15 for 45 minutes after work, with Workout at home, Find a gym nearby and Why this?, then a protein-rich lunch (sample data)" width="245" />
+  <img src="docs/screenshots/readme/today-plan-first.png" alt="Today: How you're doing at the top (a smiling face, Well recovered, one sentence and See your numbers), then Tailored to you today with a strength session at the gym at 18:15 (sample data)" width="245" />
   &nbsp;&nbsp;
-  <img src="docs/screenshots/readme/why-this.png" alt="The Why this? pop-up for the strength session: when it fits the day, the data it is based on (HRV 58 ms, 12% above the 14-day average; resting heart rate 2 bpm below; 7h 25m sleep; energy 4/5; stress 2/5, all sample data) and the rule" width="245" />
+  <img src="docs/screenshots/readme/sensanium-insight.png" alt="The Sensanium Insight pop-up for the strength session: when it fits the day, the data it is based on (lean mass 1.3 kg lower than 7 weeks ago, HRV 12% above the 14-day average, resting heart rate, sleep, energy and stress, all sample data) and how it was worked out" width="245" />
   &nbsp;&nbsp;
-  <img src="docs/screenshots/readme/how-youre-doing.png" alt="Under the plan, How you're doing: a smiling face, Well recovered, one sentence about sleep, HRV, steps and mood, and a See your numbers button (sample data)" width="245" />
+  <img src="docs/screenshots/readme/mind-week.png" alt="The top of Mind: Your week, a smiling face, You're doing great, your mood averaged 4.0 out of 5 this week, up from 3.6 the week before, and See your week in detail (sample data)" width="245" />
 </p>
 
-<p align="center"><sub>Left: Today starts with what to do. Middle: "Sensanium Insight" shows the data and the rule behind a suggestion. Right: how you're doing, in one sentence, with the numbers one tap away. Taken from the <a href="https://claude.ai/artifact/LD96zujSyhbhjV8VyR5LL5">interactive preview</a> with its built-in sample data (fictional readings, labelled in the app). These aren't live health or booking features.</sub></p>
+<p align="center"><sub>Left: Today, with how you're doing in one line, then what to do. Middle: Sensanium Insight shows the data and the rule behind a suggestion. Right: your week on Mind, from your own check-ins. Taken from the <a href="https://claude.ai/artifact/LD96zujSyhbhjV8VyR5LL5">interactive preview</a> with its built-in sample data (fictional readings, labelled in the app). These aren't live health or booking features.</sub></p>
 
 ### How a recommendation is made
 
@@ -157,6 +161,8 @@ Mood, stress, energy and a bit of space to reflect. It's all voluntary, and it's
 
 If you want, the check-in goes further: how rested, focused and connected you feel, what shaped your day (work, exercise, friends, screen time and so on), and how today went for each of your goals. Mind shows it back as trends over 7 days, 30 days or 3 months, a mood calendar you can page back through, a goal tracker, and which parts of your day tend to go with better or harder days. Those are always called patterns, never causes.
 
+**Your week** sits at the top of Mind: a face, a headline like "You're doing great" or "A mixed week", and one sentence comparing your last 7 days of check-ins with the 7 before, for example "Your mood averaged 4.0 out of 5 this week, up from 3.6 the week before. You've felt more connected." The details for each answer are one tap away. It needs three check-ins, it's never a score, and on a harder week it points gently to the support further down the page.
+
 <table>
 <tr>
 <td align="center" width="50%"><img src="docs/screenshots/readme/mind-trends.png" alt="Your trends over 3 months: mood, energy, stress, rested, focus and connected, each as 13 weekly averages with the change on the 3 months before (sample data)" width="260" /><br/><sub>Trends over 3 months, week by week · sample data</sub></td>
@@ -193,6 +199,10 @@ The snapshot also covers bedtime, active minutes, overnight breathing rate, skin
 
 **Your doctor's guidance.** After an injury, an illness or surgery, or during pregnancy, a doctor might tell you to avoid certain things for a while. On Health you can tick them: hard training, running and jumping, sauna and thermal baths, cold water, massage, or long trips and flights. You choose how long it applies (2 weeks, 6 weeks, 3 months, a date, or until you remove it). From then on the app leaves those things out. A good day gets a moderate session instead of a hard one, treatments and trip activities skip heat, cold or massage, and trips stay close enough to reach without flying. Each changed suggestion shows the guidance first, like "Guidance: no hard training · until 7 Jan". The app only keeps the ticks and the date, never the reason, and it doesn't check or interpret what you entered. There are quick presets, but they only tick the usual boxes, and you adjust them to what your doctor actually said.
 
+**Your body.** Next to your weight you can log body fat, lean mass and waist, for example from a smart scale, and add your height for BMI. Each shows how it compares with about 8 weeks ago. BMI is shown as a number, with the ranges the WHO uses as general information; the app never labels you and never uses BMI for suggestions. If you switch on **Use my body measurements for suggestions**, your own trends can shape training: when lean mass is 1 kg or more lower than about 8 weeks ago, strength comes first on days that suit effort, and if your goal is to lose weight and body fat has gone up, there's a short walk after dinner. Hiding your weight turns all of this off.
+
+<p align="center"><img src="docs/screenshots/readme/fitness-body.png" alt="Your body on Fitness: BMI 24.3 from a height of 180 cm, body fat 21.7% (1.5 points lower in 7 weeks), lean mass 60.1 kg (1.3 kg lower in 7 weeks), waist 88 cm, Log measurements, and the switch Use my body measurements for suggestions (sample data)" width="260" /><br/><sub>Your body: BMI, body fat, lean mass and waist · sample data</sub></p>
+
 **Allergies, weight and medicines.** You can choose your allergies or intolerances from the 14 allergens EU food labels have to show. The app's own recipes then warn you ("Contains gluten, which you avoid"), suggest a swap and remind you to check labels. Meal requests get words like "dairy-free" added, which you can edit before sending. You can hide weight everywhere if seeing it doesn't help you. And if a medicine affects your heart rate, Data & consent explains that you can switch heart data off. The app never asks which medicine.
 
 <table>
@@ -208,7 +218,7 @@ The snapshot also covers bedtime, active minutes, overnight breathing rate, skin
 
 ### 04. Journey: private and on your terms
 
-This tab used to be called Recovery. For people who aren't quitting anything, that sounded like getting over an illness, and it clashed with "well recovered" for the body. So now it's Journey. It's neutral, and it doesn't give anything away if someone glances at your phone. It's an optional, separate space for reflections, coping steps and people you trust. It's self-support, not addiction treatment, withdrawal advice or relapse prediction. If someone wants more, Journey links to addiction psychologists they can book by the hour (see [06](#06-professional-support-doctors-trainers-and-addiction-psychologists)).
+This tab used to be called Recovery. For people who aren't quitting anything, that sounded like getting over an illness, and it clashed with "well recovered" for the body. So now it's Journey. It's neutral, and it doesn't give anything away if someone glances at your phone. It's an optional, separate space for reflections, coping steps and people you trust. It's self-support, not addiction treatment, withdrawal advice or relapse prediction. If someone wants more, Journey links to addiction psychologists they can book by the hour (see [06](#06-professional-support-doctors-trainers-and-psychologists)).
 
 **Keychains, from Day 1 to 10 years.** There are 17, each in its own colour: silver at one year, gold at five and a rainbow finish at ten. You only see the ones you've earned, on a keyring with the newest in front. The next one peeks in from the side, blurred and unnamed, so it stays a surprise. When you reach a new one you get a confetti pop-up, once, and only on the Journey tab. The message is the same however your day is going: the keychain is yours to keep.
 
@@ -261,6 +271,10 @@ Matched trips and treatments stay hidden until you let your data choose, and tre
 </tr>
 </table>
 
+**Every treatment has a photo.** The full list on the Treatments tab shows each one with its own picture, filling the left of the row, so you can see what a sauna, a thermal bath or a cold plunge looks like before you search for one nearby.
+
+<p align="center"><img src="docs/screenshots/readme/treatments-all.png" alt="All treatments, each with a photo on the left: a sauna session, a massage, thermal baths, a gentle yoga class, an easy swim and a cold plunge, each with a map pin to find one nearby" width="260" /><br/><sub>All treatments, each with its photo</sub></p>
+
 **Request a personalised stay.** Every trip, stay or day out has a button for a short concierge request. You pick where (or "surprise me"), a budget, how long, a rough date, who's coming and what you want arranged: just the stay, the stay plus activities, or everything. You add notes and contact details, agree to be contacted, check it and send it. The request only contains your answers. The health data behind the suggestion is included only if you choose, and Journey data never is. There's no automatic booking and no partner inventory yet. Every request is handled personally.
 
 **Madeira has a photo gallery.** Five real photos of the island (the Porto Moniz coast and rock pools, the laurel forest at Fanal, the coastal path near Boaventura, and Ponta de São Lourenço) and one photo of the kind of room the concierge looks for, marked as illustrative. Each photo credits its photographer and licence. They're free-licence photos from Wikimedia Commons and Unsplash, not taken from any hotel's website. Real hotel photos will come from partner hotels once they've signed and agreed.
@@ -282,12 +296,16 @@ Matched trips and treatments stay hidden until you let your data choose, and tre
 
 <p align="center"><img src="docs/screenshots/readme/madeira-room.png" alt="Madeira, photo 6 of 6: the kind of room, illustrative, a calm bedroom with white linen and a cup by the bed, credited David Mao, Unsplash" width="260" /><br/><sub>Photo 6 of 6: the kind of room · illustrative</sub></p>
 
-### 06. Professional support: doctors, trainers and addiction psychologists
+### 06. Professional support: doctors, trainers and psychologists
 
-Sometimes a nudge isn't enough and you want to talk to an actual person. From Mind, Health and Journey you can ask for time with a doctor (everyday health questions, exercising safely), a trainer (strength, mobility) or a psychologist who specialises in addiction, paid by the hour.
+Sometimes a nudge isn't enough and you want to talk to an actual person. From Mind, Health and Journey you can ask for time with a doctor (everyday health questions, exercising safely), a trainer (strength, mobility), a psychologist (stress, worry, low mood, relationships and other everyday things) or a psychologist who specialises in addiction, paid by the hour.
+
+**Two kinds of psychologist.** Mind has a **Talk to a psychologist** card for everyday mental wellbeing and therapy: stress and burnout, worry and anxiety, low mood, a busy mind at night, relationships, grief and loss, big life changes, and confidence. Journey has the addiction psychologists. They're kept apart on purpose: only an addiction psychologist can ever receive your journey summary, and only if you tick it.
+
+<p align="center"><img src="docs/screenshots/readme/mind-psychologist.png" alt="Talk to a psychologist on Mind: reasons to swipe through such as stress and burnout and worry and anxiety, a See psychologists button, and not for emergencies with 112 or a crisis line such as 116 123" width="260" /><br/><sub>Talk to a psychologist, on Mind</sub></p>
 
 - Every profile shows its hourly rate, focus, languages and whether sessions are online or in person. Pick the length and number of sessions and you see an estimate, for example 3 one-hour sessions at €110 = €330. Payment would only happen after the professional confirms. Nothing is charged in the prototype.
-- Nothing is shared unless you tick it. A wellbeing summary (sleep, HRV, resting heart rate and steps compared with your normal) is optional. A journey summary (journey day and urge levels) can only go to a psychologist, and it never includes anything you wrote.
+- Nothing is shared unless you tick it. A wellbeing summary (sleep, HRV, resting heart rate and steps compared with your normal) is optional. A journey summary (journey day and urge levels) can only go to an addiction psychologist, and it never includes anything you wrote.
 - The request goes to the Sensanium team, who match you with a licensed, insured professional and confirm a time by email. Every request screen says it isn't for emergencies.
 - These are sample profiles with example rates. I'm recruiting the first real professionals, and until they're signed and verified, every profile is labelled as a sample.
 
@@ -469,6 +487,7 @@ Money has its own page too. [Wellness fund and the EU rules](docs/wellness-fund.
 | --- | --- | --- |
 | **Used, each with its own switch** | Sleep and bedtime · HRV and resting heart rate · steps and active minutes · overnight breathing rate and skin temperature · daylight | Compared only with the person's own usual. Nothing is on until they switch it on, and switching off stops it straight away. |
 | **Shown, never interpreted** *(planned)* | Blood pressure, blood oxygen, glucose, lab results | The person's own readings, with no thresholds or advice; they can bring them to a doctor through Professional support. Sensanium never receives lab results. |
+| **Body measurements, with their own switch** | Weight, height (for BMI), body fat, lean mass, waist | Shown back only to you. They shape suggestions only if you switch that on, and only against your own earlier values. BMI is never used for suggestions or as a label. |
 | **Things you ask it to leave out** | Your doctor's guidance (ticks only, with an optional last day) · allergies and intolerances from the 14 EU allergens | Used only to leave things out of suggestions. Sensanium never stores a reason or diagnosis, and doesn't check or interpret what's entered. |
 | **Not used** | Genetic data, diagnoses, medications, medical records, supplement advice, predictions of illness or relapse | Medical territory, or too sensitive for a wellbeing app. |
 

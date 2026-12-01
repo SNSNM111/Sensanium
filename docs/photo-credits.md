@@ -9,8 +9,8 @@ Unless listed under the Madeira gallery below, photos are from [Unsplash](https:
 | `app/assets/images/scene_lake.jpg` | App background | Federico Bottos | https://unsplash.com/photos/11H1SSVcIxc |
 | `app/assets/images/welcome_pier.jpg` | Welcome screen | Stefanus Martanto Setyo Husodo | https://unsplash.com/photos/GKR1tBkmW3M |
 | `app/assets/images/auth_lake.jpg` | Sign-in screen | Ales Krivec | https://unsplash.com/photos/HkTMcmlMOUQ |
-| `app/assets/images/meal_protein.jpg` | Explore: protein bowl | Monstruo Estudio | https://unsplash.com/photos/lQy6mHZ7fYk |
-| `app/assets/images/meal_oats.jpg` | Explore: steady-energy breakfast | Jeffrey Deng | https://unsplash.com/photos/h6t2dbYgDuc |
+| `app/assets/images/meal_protein.jpg` | Explore: protein bowl (cropped to fill the card) | Monstruo Estudio | https://unsplash.com/photos/lQy6mHZ7fYk |
+| `app/assets/images/meal_oats.jpg` | Explore: steady-energy breakfast (cropped to fill the card) | Jeffrey Deng | https://unsplash.com/photos/h6t2dbYgDuc |
 | `app/assets/images/meal_bowl.jpg` | Explore: warm, simple dinner | Webvilla | https://unsplash.com/photos/hv1MrBzGGNY |
 | `app/assets/images/meal_regular.jpg` | Explore: regular mealtimes | Breather | https://unsplash.com/photos/DEdM9Vs6s8w |
 | `app/assets/images/retreat_water.jpg` | Explore: restful stay | Ales Krivec | https://unsplash.com/photos/DgtRKZOOE0w |

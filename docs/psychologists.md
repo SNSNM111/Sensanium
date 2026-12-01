@@ -2,6 +2,15 @@
 
 The Journey tab has a short **Talk to an addiction psychologist** card. It has reasons to swipe through, one button, and the details one tap away. This page covers why someone would want a psychologist, what Sensanium does and doesn't do, and the EU rules behind the design. It's a summary to prepare for advice from a health-law specialist, not legal advice. Doctors are covered in [Talking to a doctor](doctors.md).
 
+## Two kinds of psychologist
+
+Sensanium separates two kinds of support:
+
+- **Psychologists** (on Mind) for everyday mental wellbeing and therapy: stress and burnout, worry and anxiety, low mood, a busy mind at night, relationships, grief and loss, big life changes, and confidence and self-esteem. They never receive Journey data.
+- **Addiction psychologists** (on Journey) for cravings, stopping smoking, drinking, substances or gambling, slips, and support for family and friends. Only they can receive a journey summary, and only if the person ticks it.
+
+Both are sample profiles for now, both are paid by the hour, and both cards say they aren't for emergencies, with 112 and a crisis line. Psychologists on Mind work the same way as below: the person chooses the reason, nothing is shared unless ticked, they don't prescribe, and the card says a doctor can help too if low mood or anxiety lasts or gets in the way of daily life. The EU rules below (national regulation of psychology and psychotherapy, cross-border sessions, GDPR, crisis lines, no outcome claims, age) apply to both. In some countries, therapy paid by health insurance has to be with an approved psychotherapist and may need a referral; sessions booked through Sensanium are paid by the person unless their insurer says otherwise.
+
 ## Why someone would talk to an addiction psychologist
 
 | Reason | What a psychologist can help with |

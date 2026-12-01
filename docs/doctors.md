@@ -1,6 +1,6 @@
 # Talking to a doctor through Sensanium: why, and what EU rules allow
 
-Health in the app has a **Talk to a doctor** card. Trainers are on Fitness and addiction psychologists on Journey. This page covers why someone would want a doctor, what Sensanium does and doesn't do, and the EU rules behind the design. It's a summary to prepare for advice from a health-law specialist, not legal advice.
+Health in the app has a **Talk to a doctor** card. Trainers are on Fitness, psychologists on Mind and addiction psychologists on Journey. This page covers why someone would want a doctor, what Sensanium does and doesn't do, and the EU rules behind the design. It's a summary to prepare for advice from a health-law specialist, not legal advice.
 
 ## Why someone would talk to a doctor
 
@@ -26,7 +26,7 @@ These fit what Sensanium already does: sleep, heart and activity readings, stopp
 
 - **The person chooses the reason.** Sensanium never suggests a doctor because of a reading, such as "your resting heart rate is high, see a doctor". Turning readings into advice to seek care is triage. Software with a medical purpose is a medical device under the Medical Device Regulation (see below). Sensanium stays a wellbeing app; the doctor gives the medical advice.
 - **No diagnosis, no interpretation, no medicines.** The app doesn't say what a reading means, doesn't name medicines and doesn't recommend treatment.
-- **Data is shared only when ticked.** A request can include a summary of recent readings if the person ticks it. Journey data goes only to psychologists, never with notes. Lab results are never uploaded or stored; the person can only flag that they'd like to discuss them.
+- **Data is shared only when ticked.** A request can include a summary of recent readings if the person ticks it. Journey data goes only to addiction psychologists, never with notes. Lab results are never uploaded or stored; the person can only flag that they'd like to discuss them.
 - **Not for emergencies.** Every request screen and the card say so, with 112.
 - **Sample profiles for now.** The doctors and rates shown are examples until real, verified doctors are signed. Requests go to the Sensanium team, who match the person with a licensed doctor.
 

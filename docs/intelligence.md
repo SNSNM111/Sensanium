@@ -53,6 +53,19 @@ The full card sums up the day, using only the person's own data:
 
 Rings are filled only against the person's own usual, never against a target, and empty when there's no data. There is no health score. **The data** opens the readings and comparisons behind it.
 
+## 2b-2. Your week (top of Mind)
+
+The top of Mind shows how the person's week is going, from their own check-ins only: the last 7 days against the 7 days before.
+
+| Part | What it shows |
+|---|---|
+| Face | The average mood of the last 7 days, rounded, as one of the same five faces as the check-in |
+| Headline | "You're doing great" (mood average 4 or more), "You're doing well" (3.4 or more), "A mixed week" (2.6 or more) or "A harder week" |
+| Sentence | The mood average this week, and whether it's up, down or about the same as the week before (a change of 0.3 or more counts), plus up to two other clear changes (0.5 or more) in plain words, for example "Stress is lower" or "you've felt more connected" |
+| Details | Each answer (mood, energy, stress, rested, focus, connected) this week against last week, in a pop-up |
+
+It needs at least 3 check-ins in the last 7 days; until then the card says so. It never scores anything, never uses clinical words, and on a harder week it points gently to the support options on the same page.
+
 ## 2c. Overall health summary (Health) and urge patterns (Journey)
 
 **Your last 3 months** on Health shows monthly averages for the three most recent months (the current month marked "so far"; before the 7th of a month, the three months before it instead). Each reading is compared only with the person's own earliest month in the window. There is no score, no verdict and no reason given for a change: the card says "A trend doesn't identify illness or say why a reading changed."
@@ -142,6 +155,10 @@ A suggestion changed by the guidance shows it as the first piece of evidence ("G
 | Commute | Get off one stop early and walk the rest (or park about 10 minutes' walk away) | A work day by bus, train or car, not a take-it-easier day, and either well recovered or 20% or more below usual steps yesterday |
 | Sleep | Phone away 30 minutes before bed | Screen time tagged in 3 or more of the last 7 Mind check-ins. When "wind down earlier" also fires, the screen-time data joins that card instead |
 | Calm | Reach out to someone today | Feeling connected rated 2/5 or lower on 3 or more of the last 7 Mind check-ins |
+| Activity | Strength first (for example "Moderate strength session" instead of an easy run) | Body measurements switched on, lean mass 1 kg or more lower than about 8 weeks ago, and not a take-it-easier day |
+| Activity | A 15-minute walk after dinner | Body measurements switched on, the goal "Lose weight", body fat 1.5 points or more higher than about 8 weeks ago, and not a take-it-easier day |
+
+**From body measurements.** Weight, body fat, lean mass and waist come from what the person logs on Fitness (or later a smart scale). They shape suggestions only when the person switches on **Use my body measurements for suggestions**, never while weight is hidden, and only by comparing the latest value with one at least 7 weeks earlier. BMI is shown as a number with the WHO's adult ranges as general information, never as a label for the person, and is never used for suggestions.
 
 **From the routine.** The commute suggestions use only what the person told Sensanium about their usual day (how they travel and how long it takes, and which days they work), never a place or address. They never appear on a day off, and none of the more-effort ones appear while the person's doctor's guidance leaves out hard training. The evidence shows the commute ("Your commute: 25 min by bike · work day today") next to the readings, and the rule says to travel the usual way if cycling isn't safe or possible.
 
@@ -215,16 +232,16 @@ Cards are kept simple so people can see what to do at a glance: what to do, when
 
 ## 6. Professional support: what a session request can share
 
-People can ask for time with a doctor, a trainer or an addiction psychologist, paid by the hour. This isn't a recommendation: the person chooses to ask, and Sensanium never suggests a professional because of a reading. The profiles and hourly rates in the prototype are labelled samples until real, verified professionals are signed. These rules are covered by automated tests in the app's private code.
+People can ask for time with a doctor, a trainer, a psychologist (everyday mental wellbeing and therapy) or an addiction psychologist, paid by the hour. This isn't a recommendation: the person chooses to ask, and Sensanium never suggests a professional because of a reading. The profiles and hourly rates in the prototype are labelled samples until real, verified professionals are signed. These rules are covered by automated tests in the app’s private code.
 
-**Doctors on Health, psychologists on Journey.** Both cards are kept short: a one-line header, reasons to swipe through, one button, and the details in sheets (a reason's detail, and "How it works and your rights"). The **Talk to a doctor** card lists the reasons people come to a doctor (sleep that isn't getting better, heart rate or blood pressure, stopping smoking or vaping, managing weight, tiredness, stress or burnout, drinking less, whether training, sauna or cold water is safe, blood test results, health before a trip, a check-up). Tapping one opens the doctors with that reason chosen as the request's topic. The list is general information the person picks from: it never appears because of a reading, never names a medicine and never says what a reading means. Trainers are on Fitness. The **Talk to an addiction psychologist** card on Journey lists cravings and urges, stopping smoking or vaping, drinking less or stopping, using substances less or stopping, gambling, getting back on track after a slip, stress or low mood, new routines, and support for family and friends. It says when a doctor is needed too: for medicine, or to stop heavy daily drinking safely. It never appears or changes because of urge levels. The EU rules are in [Talking to a doctor](doctors.md) and [Talking to an addiction psychologist](psychologists.md).
+**Doctors on Health, psychologists on Mind, addiction psychologists on Journey.** The **Talk to a psychologist** card on Mind lists stress and burnout, worry and anxiety, low mood, a busy mind at night, relationships, grief and loss, big life changes, and confidence; these psychologists never receive Journey data. Both cards are kept short: a one-line header, reasons to swipe through, one button, and the details in sheets (a reason's detail, and "How it works and your rights"). The **Talk to a doctor** card lists the reasons people come to a doctor (sleep that isn't getting better, heart rate or blood pressure, stopping smoking or vaping, managing weight, tiredness, stress or burnout, drinking less, whether training, sauna or cold water is safe, blood test results, health before a trip, a check-up). Tapping one opens the doctors with that reason chosen as the request's topic. The list is general information the person picks from: it never appears because of a reading, never names a medicine and never says what a reading means. Trainers are on Fitness. The **Talk to an addiction psychologist** card on Journey lists cravings and urges, stopping smoking or vaping, drinking less or stopping, using substances less or stopping, gambling, getting back on track after a slip, stress or low mood, new routines, and support for family and friends. It says when a doctor is needed too: for medicine, or to stop heavy daily drinking safely. It never appears or changes because of urge levels. The EU rules are in [Talking to a doctor](doctors.md) and [Talking to an addiction psychologist](psychologists.md).
 
 | What the request contains | When |
 |---|---|
 | Topic, how to meet, session length and number, times, notes, name and email | Always: these are the person's own answers. Consent to be contacted is required. |
 | Estimated total | Hourly rate × session length × number of sessions, for example €110 × 1 hour × 3 sessions = €330. "Not sure yet" shows no total. Nothing is charged in the prototype. |
 | Wellbeing summary | Only if "Share a summary of my recent data" is ticked: the data types the person allowed in Data & consent (sleep and bedtime, HRV, resting heart rate, steps and active minutes, overnight signals, daylight) compared with their usual, short nights and high-stress days this week, and today's energy and stress check-in. |
-| Recovery summary | Only if "Share my Recovery summary" is ticked, and only to a psychologist: the journey's day count, strong-urge days (4/5 or higher) in the last 7 days and the number of Recovery check-ins. Never what the person wrote. |
+| Recovery summary | Only if "Share my Recovery summary" is ticked, and only to an addiction psychologist: the journey's day count, strong-urge days (4/5 or higher) in the last 7 days and the number of Recovery check-ins. Never what the person wrote. |
 | Lab results | Only with a doctor, and only as a note that the person would like to discuss recent results and will bring them to the session. Sensanium never receives, stores or interprets lab results. |
 
 Every request screen says it isn't for emergencies and to call the local emergency number if someone is in danger.
