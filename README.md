@@ -37,6 +37,8 @@ An AI guide answers your questions, and every suggestion shows the data and the 
 
 Since the last update I've added:
 
+- **Type that feels like the logo.** The titles and text are now rounded, like the Sensanium wordmark, so the whole app feels like one thing.
+- **Five backgrounds.** In your profile you can choose the scene behind every screen: three dusk photos (a lake, a pier and a misty lake) and two drawn ones. Aura is soft clouds of colour. Dream is a cartoon-style landscape in gradients, with rolling hills, round trees, a low moon and stars.
 - **Your own photo.** You can add a photo of yourself. It sits next to your name when you open the app, in the corner of every screen and at the top of your profile. Only you see it. It's never sent with a request, to the AI or to anyone else.
 - **A new guided breathing.** One large card that glows. The glow swells as you breathe in and softens as you breathe out, and the seconds count down in the middle. Swipe between three rhythms, each in its own colour: Calm, Box and Wind down. Pick 1, 3 or 5 minutes.
 - **Your readings in colour.** On Health, every reading now has its own tile and its own colour: indigo for sleep, rose for HRV, sage for steps, gold for daylight and so on. Each tile shows the number, a small line of your last 7 days and how today compares with your own usual. Sleep is the big tile at the top.
@@ -72,6 +74,15 @@ Since the last update I've added:
 <td align="center" width="33%"><img src="docs/screenshots/readme/today-photo.png" alt="Today with your own photo next to Good afternoon, Sam, and the same photo in the profile button at the top right (sample photo)" width="220" /><br/><sub>Your photo, next to your name</sub></td>
 <td align="center" width="33%"><img src="docs/screenshots/readme/profile-photo.png" alt="Your profile: a large photo with an edit badge next to the name Sam, and Change photo (sample photo)" width="220" /><br/><sub>At the top of your profile</sub></td>
 <td align="center" width="33%"><img src="docs/screenshots/readme/photo-sheet.png" alt="Your photo: only you see it, in the app; it's never sent with a request, to Ask, or to anyone else; Choose a photo, Take a photo, Remove photo" width="220" /><br/><sub>Only you see it</sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center" width="25%"><img src="docs/screenshots/readme/backgrounds.png" alt="Your background in the profile: five choices, Dusk, Pier, Mist, Aura and Dream, with Dream selected" width="190" /><br/><sub>Choose your background</sub></td>
+<td align="center" width="25%"><img src="docs/screenshots/readme/background-dream.png" alt="Dream: a cartoon-style gradient landscape with rolling purple hills, round trees, a low moon and stars behind the Where do you live step" width="190" /><br/><sub>Dream</sub></td>
+<td align="center" width="25%"><img src="docs/screenshots/readme/background-aura.png" alt="Aura: soft clouds of mauve, rose, indigo and peach behind Today" width="190" /><br/><sub>Aura</sub></td>
+<td align="center" width="25%"><img src="docs/screenshots/readme/background-pier.png" alt="Pier: a violet sunset over a wooden pier behind Today" width="190" /><br/><sub>Pier</sub></td>
 </tr>
 </table>
 
