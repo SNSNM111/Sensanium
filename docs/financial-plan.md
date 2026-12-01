@@ -10,6 +10,7 @@ This page sets out how I would use a €300k pre-seed round and what the next fi
 - **Three revenue streams in the projections:** a **€10 a month** membership, about **€300 per trip** booked through the travel concierge, and **15% of each hour** booked with a doctor, trainer or addiction psychologist.
 - **€300k funds 12 months with a team of two** (me and a technical co-founder; the rest goes to the business): public beta in spring 2027, launch, about 1,300 paying members by month 12, the first signed professionals and concierge trips, then a seed round.
 - **Year 5:** 58,710 paying members and €6.40M revenue. Monthly EBITDA turns positive in month 56, after €5.3M raised in total.
+- **Path to €1B (upside scenario):** with trips as the main business, 14 EU countries and employer and insurer deals, revenue could reach €146M in Year 7, worth about €1B at 7× revenue, on €34M raised. See [Path to €1B](#path-to-1b-upside-scenario).
 - **The biggest risk is retention.** If members leave at the category's typical rate, the money runs out in Year 5 (see the downside case).
 
 ## How the €300k would be used
@@ -117,6 +118,42 @@ Paid ads on their own only return 0.9–1.5× their cost, so growth has to come 
 | Professional hours per member per year | 0.15 | 0.55 | 0.80 | €100 average hour, 15% fee, €2.50 payment cost |
 | AI, cloud & data per member per month | in budget | €0.80 | €0.70 | Falls with scale |
 | Team (people) | 2 | 14 | 23 | Average cost €57k–€80k incl. employer costs |
+
+## Path to €1B (upside scenario)
+
+The base case above is the plan. This is a separate, more ambitious scenario that shows what it would take for Sensanium to become a company worth about **€1B within seven years**. Years 1 and 2 are identical to the base case; from Year 3 three levers are switched on, each only once the one before it works.
+
+1. **Bookings become the business.** Trips per member a year rise from 0.075 to 0.30, members book 3.5 treatments a year at partner venues (15% fee), and an AI-assisted concierge cuts the cost of a trip from €90 to €50.
+2. **More EU countries.** From Berlin and the Netherlands to 14 EU countries by Year 7.
+3. **Employers and insurers.** They pay €4 a month per covered employee, reaching 300,000 seats by Year 7; their employees book at half the member rate.
+
+| € | Year 1 (2027) | Year 2 (2028) | Year 3 (2029) | Year 4 (2030) | Year 5 (2031) | Year 6 (2032) | Year 7 (2033) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Countries | 2 | 2 | 4 | 7 | 10 | 12 | 14 |
+| Paying members at year end | 1,293 | 6,950 | 52,576 | 143,818 | 277,807 | 435,546 | 592,347 |
+| Employer and insurer seats | – | – | 5,000 | 30,000 | 90,000 | 180,000 | 300,000 |
+| Trips | €0.0M | €0.1M | €1.0M | €4.9M | €14.4M | €31.5M | €56.3M |
+| Membership | €0.1M | €0.5M | €3.2M | €10.0M | €21.0M | €35.0M | €50.3M |
+| Partner-venue treatments | – | – | €0.3M | €2.0M | €5.4M | €11.3M | €19.7M |
+| Employers and insurers | – | – | €0.1M | €0.9M | €3.0M | €6.7M | €11.8M |
+| Professional support | €0.0M | €0.0M | €0.3M | €1.1M | €2.9M | €5.4M | €8.4M |
+| **Total revenue** | **€0.06M** | **€0.54M** | **€4.97M** | **€18.9M** | **€46.7M** | **€89.9M** | **€146.5M** |
+| **EBITDA** | **−€0.2M** | **−€0.8M** | **−€4.2M** | **−€6.2M** | **−€1.7M** | **€13.9M** | **€44.3M** |
+| Team (people) | 2 | 8 | 35 | 85 | 150 | 220 | 280 |
+
+At 7× Year-7 revenue, that is a value of about **€1.0B**. For comparison, [Wellhub](https://multiples.vc/private-comps/wellhub) was valued at $2.4B in August 2023, 3.2× its revenue, and [Oura](https://multiples.vc/private-comps/oura) at $11B in October 2025, 22× its revenue.
+
+**What must be true, round by round.** Each round is raised only when its gate is met; if one isn't, Sensanium stays on the base case.
+
+| Round | Raised only when these are true | Amount |
+| --- | --- | ---: |
+| Pre-seed · now | Working prototype, financial plan, public beta ready for spring 2027 | €0.3M |
+| Seed · early 2028 | 40% of beta users still return in week 4; about 1,300 paying members | €2M |
+| Series A · early 2029 | 19%+ still paying after a year; first trips and venue bookings; first employer pilot | €12M |
+| Series B · early 2030 | 28%+ still paying after a year; 1 in 10 members books a trip; 4 countries; 5,000 employer seats | €20M |
+| Years 4–7 | Up to 42% still paying after a year; 14 countries; 300,000 employer seats; profitable from Year 6 | Self-funded |
+
+€34.3M raised in total, against €5.3M in the base case. Key assumptions from Year 3 to Year 7: 12-month retention 28% → 42%; marketing €3.5M → €30M a year; paid cost per new member €60 → €110; half of new members from referrals, partners and employers by Year 5. **This is a scenario, not a forecast**: it depends above all on far more members staying than in the category today.
 
 ## Downside case
 

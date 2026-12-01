@@ -506,6 +506,10 @@ Before scaling, I want honest answers to a few questions:
 
 The plan is for the public beta to be **ready to download in spring 2027** on iPhone and Android. Getting there costs about **€610 to €1,360 once** (developer accounts, company registration, a privacy and GDPR check) and about **€540 to €570 a month** while it runs, mostly Thryve for wearable data. A three-month beta comes to about €2,230 to €3,070. The full breakdown is in the [financial plan](docs/financial-plan.md#what-the-public-beta-costs).
 
+### Path to €1B
+
+Next to the careful base case, the deck and financial plan show an **upside scenario**: the same first two years, then three levers from Year 3. Trips and partner-venue treatments become the main business, Sensanium opens in 14 EU countries, and employers and insurers pay for their staff. That reaches about **€146M revenue in Year 7**, worth about **€1B** at 7× revenue, on €34M raised, but only if far more members keep paying than is usual today. Each funding round has a gate it must pass first. Details: [Path to €1B](docs/financial-plan.md#path-to-1b-upside-scenario).
+
 ### Use of the €300k
 
 Two people for the first 12 months, me (€60k) and a technical co-founder (€54k), and **€186k for the business**: marketing, running costs, legal and GDPR, professionals and the travel concierge, research, tools and a reserve.
