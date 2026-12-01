@@ -2,13 +2,13 @@
 
 # sensanium
 
-### Your wellbeing, intelligently connected.
+### Healthy living, made personal.
 
-*Your personal AI wellbeing companion. Bringing together your mind, body, lifestyle and goals to provide tailored daily guidance, healthier routines and meaningful wellness experiences.*
+*Your AI guide to a healthier lifestyle: what to eat, how to move, when to rest and how to look after your mind, tailored every day to your own data.*
 
 [**Visit sensanium.com**](https://sensanium.com) &nbsp;·&nbsp; [**Try the interactive prototype**](https://claude.ai/artifact/LD96zujSyhbhjV8VyR5LL5) &nbsp;·&nbsp; [**How recommendations are chosen**](docs/intelligence.md) &nbsp;·&nbsp; [**Pitch deck (PDF)**](https://github.com/SNSNM111/Sensanium/raw/main/docs/pitch/Sensanium_pitch_deck.pdf)
 
-<sub>Public beta ready to download in spring 2027 · Founder-built prototype · Non-medical wellbeing</sub>
+<sub>Public beta ready to download in spring 2027 · Founder-built prototype · Healthy lifestyle, not a medical device</sub>
 
 <br/><br/>
 
@@ -20,10 +20,24 @@
 
 ---
 
+## What Sensanium is
+
+Sensanium helps people live more healthily, one day at a time. It reads your own data (sleep, heart, activity, body measurements, your check-ins and your routine) and turns it into a few things to do today:
+
+- **Food:** a meal that fits your day, like a protein-rich lunch after training or a steady breakfast after a short night, with a recipe, allergy warnings and a meal-prep plan from the AI.
+- **Movement:** the right kind of training for how recovered you are, fitted around your work and commute.
+- **Sleep and recovery:** a better evening, a usual bedtime, and time to switch off.
+- **Mind:** check-ins, how your week is going, and a psychologist when you want one.
+
+An AI guide answers your questions, and every suggestion shows the data and the rule behind it.
+
+**Where I want to take it.** In the long run I want Sensanium to help people stay well for longer. In the EU, anything that claims to prevent disease or lower health risk is a medical device, so that would be a separate, certified product, built on clinical evidence once the lifestyle app has proven itself. Until then, Sensanium makes no health claims.
+
 ## What's new (December 2026)
 
 Since the last update I've added:
 
+- **Healthy living, made personal.** A clearer focus: an AI guide to a healthier lifestyle and better food, tailored to your own data.
 - **A simpler Today.** How you're doing in one line at the top, then what to do today, in big, simple cards. The numbers and the reasons are still there, one tap away, under **Sensanium Insight** and **See your numbers**.
 - **Suggestions from your routine.** On a good day, cycle to work instead of walking or take the longer way on your bike. On a quiet day, get off a stop early. On an easier day, ride gently. Plus a phone-free half hour before bed and reaching out to someone, when your check-ins point to them.
 - **Your week, on Mind.** A face and one line at the top, like "You're doing great: your mood averaged 4.0 this week, up from 3.6 the week before", from your own check-ins.
