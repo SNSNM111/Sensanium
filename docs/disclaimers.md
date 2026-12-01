@@ -22,7 +22,7 @@ When opened from a screen, the page scrolls to the matching section and highligh
 | How suggestions are chosen | From the person's own data and a simple rule, shown in Sensanium Insight. Nobody can pay to change suggestions or their order. |
 | Partner venues and the 15% commission | Sensanium passes on the request; the venue provides the treatment and is responsible for it. The person pays the venue's normal price; the venue pays Sensanium 15%. The commission never changes suggestions or their order; venues are in a fixed order and none can pay to be higher. The map search earns nothing. Requests hold only what the person types, never health data. |
 | Doctors, trainers and psychologists | Independent professionals, responsible for their own advice. Data goes to them only when ticked; Journey data only to addiction psychologists, never notes. |
-| Ask Sensanium | AI answers can be wrong; general information, not medical advice. Ask doesn't see health data. |
+| Ask Sensanium | AI answers can be wrong; general information, not medical advice. Ask sees health data only if the person switches on "Let Ask see my summary", and they can read what it sees. |
 | An early version | Sample data, venues and professionals are labelled, with example names and prices. No ratings or reviews yet. |
 | Your data | Only the data the person switches on, only for their own suggestions. Never for ads, never sold. Links to Data & consent. |
 

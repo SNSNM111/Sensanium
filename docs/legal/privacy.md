@@ -40,9 +40,14 @@ The controller is [[COMPANY]], [[ADDRESS]], [[EMAIL]]. Our data protection offic
 - Legal basis: your explicit consent (Article 9(2)(a)).
 - Kept until you disconnect or delete them.
 
-**Ask Sensanium.** What you type in the chat, sent only when you tap send, plus a daily counter.
-- We don't attach your profile or health data, and the chat isn't saved.
-- Legal basis: our contract with you (Article 6(1)(b)). If you type health information, your explicit consent (Article 9(2)(a)), which you give by sending it.
+**Ask Sensanium.** What you type in the chat, sent only when you tap send, plus a daily counter. The chat isn't saved.
+- If you switch on **Let Ask see my summary** (off until you do), a short summary goes with each question:
+  - your readings against your usual, only for the data types you switched on;
+  - today's check-in, your week on Mind and today's suggestions;
+  - everyday measurements you logged today or yesterday;
+  - your goals, food preference, allergies, doctor's guidance ticks and usual day.
+- The summary never includes Journey records, notes, weight or body measurements, readings that are shown only, or private items. You can read the exact text on the Ask screen.
+- Legal basis: our contract with you (Article 6(1)(b)). For health information, whether in the summary or typed by you, your explicit consent (Article 9(2)(a)), which you can withdraw by switching the summary off.
 - The counter is kept for one day.
 - In the web preview, Ask runs on your own Claude account, and Anthropic handles it under its own privacy policy.
 

@@ -36,7 +36,8 @@ Version [[VERSION]]. These terms apply between you and [[COMPANY]] ("Sensanium",
 
 - Ask is a chat with an **AI system**, not a person. We tell you this on the Ask screen, as the EU AI Act (Regulation (EU) 2024/1689, Article 50) requires.
 - Answers are generated automatically and **can be wrong**. They're general wellbeing information, not medical advice.
-- Ask only knows what you type. Don't type other people's personal data, or anything you'd rather not share.
+- Ask only knows what you type, unless you switch on **Let Ask see my summary**. Then it also sees a short summary of your own data, which you can read first. It uses it to tailor general ideas, and still doesn't diagnose or interpret your readings.
+- Don't type other people's personal data, or anything you'd rather not share.
 - In the web preview, Ask runs on **your own Claude account**, under Anthropic's terms. In the app, your question goes through our server to our AI provider. There's a daily limit.
 - Where the preview can't reach Claude, your question opens in Claude itself for you to check and send. Nothing is sent from Sensanium.
 
