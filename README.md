@@ -14,7 +14,7 @@
 
 <a href="https://claude.ai/artifact/LD96zujSyhbhjV8VyR5LL5"><img src="docs/screenshots/readme/qr-preview.png" alt="QR code that opens the interactive Sensanium app on your phone" width="150" /></a>
 
-<sub><b>Scan to open the app on your phone.</b> On a computer, the <a href="https://claude.ai/artifact/LD96zujSyhbhjV8VyR5LL5">same link</a> opens it inside a phone.</sub>
+<sub><b>Scan to open the app on your phone.</b> On a computer or tablet, the <a href="https://claude.ai/artifact/LD96zujSyhbhjV8VyR5LL5">same link</a> opens it with the background filling the whole screen.</sub>
 
 </div>
 
