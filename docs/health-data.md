@@ -26,6 +26,8 @@ The **Wellness fund** isn't health data and isn't used for suggestions: it's a g
 
 **Body measurements** (Fitness): height, and on each day's entry body fat, lean mass and waist next to the weight. They are health data, so they follow weight tracking (off until turned on, can be hidden or deleted) and shape suggestions only with their own switch, **Use my body measurements for suggestions**, which is off by default. BMI is calculated from height and shown as a number with general information; Sensanium never labels the person or uses BMI for suggestions.
 
+**Your measurements** (Health, and links from Today, Fitness and Mind): any of 1,200 metrics the person chooses to log. They're health data the person enters. Each value is stored with only the metric, the day and the number, never free text. They're shown back against the person's own usual and shape suggestions only with **Use what I log for suggestions**, which is off by default, and then only the 48 metrics marked "Used for suggestions". Medical readings (blood pressure, glucose, blood oxygen, ECG, spirometry, cholesterol), home tests and screening questionnaire scores are **shown only**: no usual, comparison, threshold or advice, and never used. Journey and intimate items are **private**: never used or shared. See [Your measurements](measurements.md).
+
 **Things the person asks Sensanium to leave out** (Health). These are health information the person enters, used only to leave things out of suggestions:
 
 - **Doctor's guidance**: ticks for hard training, running and jumping, sauna and thermal baths, cold water, massage, and long trips or flights, with an optional last day. No reason, condition or free text is stored; the database rejects anything but the ticks and a date. Sensanium doesn't check or interpret it.
@@ -47,7 +49,7 @@ How consent works in the app:
 
 | Data | Safe way to use it |
 |---|---|
-| Blood pressure, blood oxygen, ECG and irregular-rhythm notifications, glucose from sensors | Display the person's own readings only. No thresholds, alerts or advice, because interpreting them is a medical purpose. The person can share them with a doctor through Professional support. |
+| Blood pressure, blood oxygen, ECG and irregular-rhythm notifications, glucose, spirometry, cholesterol, urine strips, home tests, screening questionnaire scores | In the app today, as entered in Your measurements, marked "Shown only". Display the person's own values only. No usual, thresholds, alerts or advice, because interpreting them is a medical purpose. Never used for suggestions. The person can show them to a doctor. Sensanium still never receives lab results from a lab. |
 | Lab results | See [Talking to a doctor](doctors.md). In a doctor session request, the person can tick "I'd like to discuss recent lab results" and brings them to the session. Sensanium never receives, stores or interprets them. The database rejects the flag for anyone but a doctor. |
 | Menstrual cycle | Planned: its own switch, off by default, never shared, to fit training and energy suggestions to the cycle. |
 

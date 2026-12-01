@@ -37,6 +37,7 @@ An AI guide answers your questions, and every suggestion shows the data and the 
 
 Since the last update I've added:
 
+- **Your measurements.** You can now log any of 1,200 health metrics, from water and sleep to how your back feels. Search for one, pick from a short list, or browse 12 areas. Each one has the simplest input for it: a number, 0 to 10, a count with plus and minus, or yes and no. About fifty everyday ones can shape suggestions, like more water, a cooler bedroom or standing up once an hour. Medical readings and home tests are shown, never interpreted.
 - **Less small print.** Older testers found the long notes under every card hard to read. So I moved the disclaimers to one page, **Disclaimers and safety**. Cards now keep only what's needed: a one-line safety note on sauna, thermal baths and cold water, and the commission on the booking screens.
 - **Book treatments at partner venues.** Tap any treatment to see partner venues with example prices and send a booking request. Sensanium earns 15% of each booking from the venue, and says so on every booking screen. You pay the venue's normal price, and the commission never changes what you're suggested.
 - **Healthy living, made personal.** A clearer focus: an AI guide to a healthier lifestyle and better food, tailored to your own data.
@@ -229,6 +230,31 @@ The snapshot also covers bedtime, active minutes, overnight breathing rate, skin
 <tr>
 <td align="center" width="50%"><img src="docs/screenshots/readme/today-guidance.png" alt="Tailored to you today: a moderate strength session; your readings look good, but you asked to keep it moderate, with Guidance: no hard training until 7 Jan and HRV 58 ms 12% above (sample data)" width="260" /><br/><sub>A good day, kept moderate · sample data</sub></td>
 <td align="center" width="50%"><img src="docs/screenshots/readme/recipe-allergy.png" alt="Warm grain bowl recipe that opens with: Contains gluten, which you avoid; use gluten-free oats, or rice or quinoa instead of other grains; always check the labels of what you buy" width="260" /><br/><sub>Recipes warn about your allergies</sub></td>
+</tr>
+</table>
+
+**Your measurements.** I got a list of 1,200 health metrics, from resting heart rate and water to bedroom temperature, eye strain and how your back feels. All of them can now be logged, but the screen only shows a little at a time. There's a search box, your own list with the latest values, ten everyday ones to start with, and 12 areas you can open, each with its groups folded. Tapping one opens a single sheet with the simplest input for it: a number with its unit, hours and minutes, 0 to 10 as big buttons, a count with plus and minus, or yes and no. You pick the day and save.
+
+Each metric says how it's used. About fifty everyday ones are **used for suggestions**, but only if you switch that on:
+- water under 1.5 litres;
+- fibre under 25 g;
+- a bedroom above 21°C;
+- sitting for an hour without a break;
+- stuffy air;
+- more screen time than usual.
+
+Each idea shows the value and the rule, like every other suggestion. Up to two go on Today, and the rest are on the measurements screen. Logging pain, soreness or feeling unwell keeps the day moderate.
+
+Blood pressure, glucose, ECG, home tests and screening questionnaire scores are **shown only**: no comparison, no advice, never used. Journey items stay **private**. The full rules are in [Your measurements](docs/measurements.md).
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="docs/screenshots/readme/measurements-hub.png" alt="Your measurements: search 1,200 measurements, and your list with daily water intake 1.2 litres, fibre 19 g, protein 56 g, fruit 1 serving and vegetables 2 servings, each used for suggestions (sample data)" width="260" /><br/><sub>Search, then your own list · sample data</sub></td>
+<td align="center" width="50%"><img src="docs/screenshots/readme/measurement-entry.png" alt="Logging daily water intake: 1.5 L typed in, today chosen, a Save button, and recent values with the usual of 1.2 litres (sample data)" width="260" /><br/><sub>One sheet, the simplest input</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="docs/screenshots/readme/measurement-ideas-today.png" alt="Today: a glass of water with each meal at 12:30 near work, and cool the bedroom before bed at 22:30, each with Sensanium Insight (sample data)" width="260" /><br/><sub>Two ideas from what you log, on Today</sub></td>
+<td align="center" width="50%"><img src="docs/screenshots/readme/measurement-areas.png" alt="Browse by area: heart and circulation, sleep, body, movement and training, food and drink, mind and mood, energy and routines, symptoms, cycle and intimate health, readings and home tests, home and outdoors, and Journey" width="260" /><br/><sub>12 areas to browse</sub></td>
 </tr>
 </table>
 
@@ -526,6 +552,7 @@ Money has its own page too. [Wellness fund and the EU rules](docs/wellness-fund.
 | --- | --- | --- |
 | **Used, each with its own switch** | Sleep and bedtime · HRV and resting heart rate · steps and active minutes · overnight breathing rate and skin temperature · daylight | Compared only with the person's own usual. Nothing is on until they switch it on, and switching off stops it straight away. |
 | **Shown, never interpreted** *(planned)* | Blood pressure, blood oxygen, glucose, lab results | The person's own readings, with no thresholds or advice; they can bring them to a doctor through Professional support. Sensanium never receives lab results. |
+| **Your measurements, with their own switch** | Any of 1,200 metrics you choose to log | Shown against your own usual. About fifty everyday ones can shape suggestions if you switch that on. Medical readings, home tests and screening scores are shown only, and Journey items stay private. |
 | **Body measurements, with their own switch** | Weight, height (for BMI), body fat, lean mass, waist | Shown back only to you. They shape suggestions only if you switch that on, and only against your own earlier values. BMI is never used for suggestions or as a label. |
 | **Things you ask it to leave out** | Your doctor's guidance (ticks only, with an optional last day) · allergies and intolerances from the 14 EU allergens | Used only to leave things out of suggestions. Sensanium never stores a reason or diagnosis, and doesn't check or interpret what's entered. |
 | **Not used** | Genetic data, diagnoses, medications, medical records, supplement advice, predictions of illness or relapse | Medical territory, or too sensitive for a wellbeing app. |
@@ -555,6 +582,7 @@ Sensanium/
 ├── docs/wellness-fund.md          # Saving toward a trip, and the EU rules
 ├── docs/partners.md               # Partner venues, the 15% commission and the EU rules
 ├── docs/disclaimers.md            # The disclaimers page, and what stays on screen
+├── docs/measurements.md           # 1,200 health metrics: logging, uses and rules
 ├── docs/pitch/                    # Pitch deck (PDF + PowerPoint)
 ├── Today Page.png                 # Today's dashboard
 ├── Recommendation Section.png     # Daily recommendations
