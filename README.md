@@ -37,6 +37,7 @@ An AI guide answers your questions, and every suggestion shows the data and the 
 
 Since the last update I've added:
 
+- **Terms, privacy and legal notice.** The app now has plain-language Terms of use, a Privacy notice and a Legal notice, written for EU law. They're one tap away before you start and in your profile, and the app keeps a record of when you accepted them. Your consent to health data stays separate.
 - **Your measurements.** You can now log any of 1,200 health metrics, from water and sleep to how your back feels. Search for one, pick from a short list, or browse 12 areas. Each one has the simplest input for it: a number, 0 to 10, a count with plus and minus, or yes and no. About fifty everyday ones can shape suggestions, like more water, a cooler bedroom or standing up once an hour. Medical readings and home tests are shown, never interpreted.
 - **Less small print.** Older testers found the long notes under every card hard to read. So I moved the disclaimers to one page, **Disclaimers and safety**. Cards now keep only what's needed: a one-line safety note on sauna, thermal baths and cold water, and the commission on the booking screens.
 - **Book treatments at partner venues.** Tap any treatment to see partner venues with example prices and send a booking request. Sensanium earns 15% of each booking from the venue, and says so on every booking screen. You pay the venue's normal price, and the commission never changes what you're suggested.
@@ -542,6 +543,10 @@ People should be able to use Sensanium without feeling measured, judged or sold 
 
 Doctors and psychologists have their own pages. [Talking to a doctor](docs/doctors.md) and [Talking to an addiction psychologist](docs/psychologists.md) cover why people would see one through Sensanium and which EU rules apply (medical devices, cross-border telemedicine, prescriptions, the ban on advertising prescription medicines, GDPR, the European Health Data Space and referral fees).
 
+**Terms, privacy and the legal notice.** I wrote the [Terms of use](docs/legal/terms.md), the [Privacy notice](docs/legal/privacy.md) and the [Legal notice](docs/legal/legal-notice.md) in plain English, for EU law. The terms cover what Sensanium is and isn't (a wellbeing guide, not a medical device), the AI chat, independent professionals, partner bookings as a marketplace with the 15% commission and how ranking works, the 14-day right of withdrawal for a future paid membership, and complaints. The privacy notice covers every point GDPR asks for, including the legal basis for each kind of data and your rights. Accepting the terms is never consent to health data: that stays a separate switch per data type. The company details are filled in, and a lawyer checks the text, before launch. [EU legal compliance](docs/legal.md) maps each law to the app and lists what's still open.
+
+<p align="center"><img src="docs/screenshots/readme/terms.png" alt="Terms of use in the app: a prototype banner saying company details are added and a lawyer checks the text before launch, then who we are, and section 2: Sensanium is a wellbeing guide and not a medical device under the EU Medical Device Regulation" width="260" /><br/><sub>Terms of use, in the app</sub></p>
+
 The small print has its own page. [Disclaimers and safety](docs/disclaimers.md) lists what the app's disclaimers page says and which short lines stay on the screens, like the commission at booking and the safety note on heat and cold.
 
 Partner bookings have their own page. [Partner venues and the 15% commission](docs/partners.md) covers Sensanium's role as a marketplace, how ranking and the commission are disclosed, the platform rules for venues, the ban on fake reviews, prices, and why the person pays the venue directly so Sensanium never holds their money.
@@ -583,6 +588,8 @@ Sensanium/
 ├── docs/partners.md               # Partner venues, the 15% commission and the EU rules
 ├── docs/disclaimers.md            # The disclaimers page, and what stays on screen
 ├── docs/measurements.md           # 1,200 health metrics: logging, uses and rules
+├── docs/legal.md                  # EU legal compliance: law by law, and what's left
+├── docs/legal/                    # Terms of use, Privacy notice, Legal notice
 ├── docs/pitch/                    # Pitch deck (PDF + PowerPoint)
 ├── Today Page.png                 # Today's dashboard
 ├── Recommendation Section.png     # Daily recommendations
