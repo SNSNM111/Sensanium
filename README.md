@@ -37,6 +37,7 @@ An AI guide answers your questions, and every suggestion shows the data and the 
 
 Since the last update I've added:
 
+- **Book treatments at partner venues.** Tap any treatment to see partner venues with example prices and send a booking request. Sensanium earns 15% of each booking from the venue, and says so on every booking screen. You pay the venue's normal price, and the commission never changes what you're suggested.
 - **Healthy living, made personal.** A clearer focus: an AI guide to a healthier lifestyle and better food, tailored to your own data.
 - **A simpler Today.** How you're doing in one line at the top, then what to do today, in big, simple cards. The numbers and the reasons are still there, one tap away, under **Sensanium Insight** and **See your numbers**.
 - **Suggestions from your routine.** On a good day, cycle to work instead of walking or take the longer way on your bike. On a quiet day, get off a stop early. On an easier day, ride gently. Plus a phone-free half hour before bed and reaching out to someone, when your check-ins point to them.
@@ -289,6 +290,15 @@ Matched trips and treatments stay hidden until you let your data choose, and tre
 
 <p align="center"><img src="docs/screenshots/readme/treatments-all.png" alt="All treatments, each with a photo on the left: a sauna session, a massage, thermal baths, a gentle yoga class, an easy swim and a cold plunge, each with a map pin to find one nearby" width="260" /><br/><sub>All treatments, each with its photo</sub></p>
 
+**Book at a partner venue.** Tap a treatment, or **Book with a partner** on a matched one, and you see partner venues for it: the area, an example price per person and what's included. You pick a day, a time of day and how many people, add your name and email, and send a request; the Sensanium team books it with the venue. You pay the venue directly at its normal price, and the venue pays Sensanium 15%. The request contains only what you type, never your health data. The commission never changes which treatments you're suggested or their order, and if your doctor's guidance leaves out heat, cold or massage, booking for it is paused. For now the venues are samples with fictional names and example prices, and there are no ratings. How this fits EU marketplace rules is in [Partner venues and the 15% commission](docs/partners.md).
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="docs/screenshots/readme/treatment-partners.png" alt="A massage: book at a partner venue. Sample venues: Calm Hands Massage Studio in Amsterdam Centrum at 75 euros per person for 60 minutes, and Linen and Leaf Day Spa in Haarlem at 85 euros, each with Request to book, and the note that Sensanium earns 15% of the booking from the venue" width="260" /><br/><sub>Partner venues for a treatment · sample venues</sub></td>
+<td align="center" width="50%"><img src="docs/screenshots/readme/booking-request.png" alt="Request to book at Calm Hands Massage Studio: tomorrow, evening, 2 people, about 150 euros paid at the venue (example price), name, email, notes and consent to be contacted" width="260" /><br/><sub>Request to book · paid at the venue</sub></td>
+</tr>
+</table>
+
 **Request a personalised stay.** Every trip, stay or day out has a button for a short concierge request. You pick where (or "surprise me"), a budget, how long, a rough date, who's coming and what you want arranged: just the stay, the stay plus activities, or everything. You add notes and contact details, agree to be contacted, check it and send it. The request only contains your answers. The health data behind the suggestion is included only if you choose, and Journey data never is. There's no automatic booking and no partner inventory yet. Every request is handled personally.
 
 **Madeira has a photo gallery.** Five real photos of the island (the Porto Moniz coast and rock pools, the laurel forest at Fanal, the coastal path near Boaventura, and Ponta de São Lourenço) and one photo of the kind of room the concierge looks for, marked as illustrative. Each photo credits its photographer and licence. They're free-licence photos from Wikimedia Commons and Unsplash, not taken from any hotel's website. Real hotel photos will come from partner hotels once they've signed and agreed.
@@ -444,7 +454,8 @@ Before scaling, I want honest answers to a few questions:
 
 - **Membership: €10 a month.** The daily plan, Mind, Health, Fitness, Treatments, Trips, Journey and Ask.
 - **Travel concierge: about €300 per trip**, as commission from partner stays the concierge arranges personally.
-- **Professional support: 15% of each hour booked.** Sessions with doctors, trainers and addiction psychologists are paid by the hour. The example rates in the prototype run from €60 to €140 an hour, and no professionals are signed yet. Addiction support is never behind a paywall.
+- **Professional support: 15% of each hour booked.** Sessions with doctors, trainers, psychologists and addiction psychologists are paid by the hour. The example rates in the prototype run from €60 to €140 an hour, and no professionals are signed yet. Addiction support is never behind a paywall.
+- **Treatment bookings: 15% of each booking at a partner venue**, paid by the venue: saunas, massages, thermal baths, yoga, swimming and cold plunges. The person pays the venue's normal price. This stream isn't in the five-year numbers yet, because it needs pilot data on how often members book.
 
 ### Public beta: spring 2027
 
@@ -495,6 +506,8 @@ People should be able to use Sensanium without feeling measured, judged or sold 
 
 Doctors and psychologists have their own pages. [Talking to a doctor](docs/doctors.md) and [Talking to an addiction psychologist](docs/psychologists.md) cover why people would see one through Sensanium and which EU rules apply (medical devices, cross-border telemedicine, prescriptions, the ban on advertising prescription medicines, GDPR, the European Health Data Space and referral fees).
 
+Partner bookings have their own page. [Partner venues and the 15% commission](docs/partners.md) covers Sensanium's role as a marketplace, how ranking and the commission are disclosed, the platform rules for venues, the ban on fake reviews, prices, and why the person pays the venue directly so Sensanium never holds their money.
+
 Money has its own page too. [Wellness fund and the EU rules](docs/wellness-fund.md) explains why Sensanium doesn't hold anyone's money yet (EU rules on deposits, e-money and payment services), what selling trips would mean under package travel rules, why a trip or treatment paid for with savings can't be called "free", and how saving through a licensed partner could work.
 
 | | Data | How |
@@ -528,6 +541,7 @@ Sensanium/
 ├── docs/doctors.md                # Talking to a doctor, and the EU rules
 ├── docs/psychologists.md          # Talking to an addiction psychologist
 ├── docs/wellness-fund.md          # Saving toward a trip, and the EU rules
+├── docs/partners.md               # Partner venues, the 15% commission and the EU rules
 ├── docs/pitch/                    # Pitch deck (PDF + PowerPoint)
 ├── Today Page.png                 # Today's dashboard
 ├── Recommendation Section.png     # Daily recommendations

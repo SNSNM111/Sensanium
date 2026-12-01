@@ -6,7 +6,8 @@ This page sets out how I would use a €300k pre-seed round and what the next fi
 
 ## In short
 
-- **Three revenue streams:** a **€10 a month** membership, about **€300 per trip** booked through the travel concierge, and **15% of each hour** booked with a doctor, trainer or addiction psychologist.
+- **A fourth stream, not yet in the numbers below:** 15% of each treatment booked at a partner venue (sauna, massage, thermal baths, yoga, swimming, cold plunge), paid by the venue. It needs pilot data on how often members book before it's added to the projections. See [Partner venues and the 15% commission](partners.md).
+- **Three revenue streams in the projections:** a **€10 a month** membership, about **€300 per trip** booked through the travel concierge, and **15% of each hour** booked with a doctor, trainer or addiction psychologist.
 - **€300k funds 12 months with a team of two** (me and a technical co-founder; the rest goes to the business): public beta in spring 2027, launch, about 1,300 paying members by month 12, the first signed professionals and concierge trips, then a seed round.
 - **Year 5:** 58,710 paying members and €6.40M revenue. Monthly EBITDA turns positive in month 56, after €5.3M raised in total.
 - **The biggest risk is retention.** If members leave at the category's typical rate, the money runs out in Year 5 (see the downside case).
