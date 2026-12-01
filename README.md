@@ -37,6 +37,7 @@ An AI guide answers your questions, and every suggestion shows the data and the 
 
 Since the last update I've added:
 
+- **Your own photo.** You can add a photo of yourself. It sits next to your name when you open the app, in the corner of every screen and at the top of your profile. Only you see it. It's never sent with a request, to the AI or to anyone else.
 - **A new guided breathing.** One large card that glows. The glow swells as you breathe in and softens as you breathe out, and the seconds count down in the middle. Swipe between three rhythms, each in its own colour: Calm, Box and Wind down. Pick 1, 3 or 5 minutes.
 - **Your readings in colour.** On Health, every reading now has its own tile and its own colour: indigo for sleep, rose for HRV, sage for steps, gold for daylight and so on. Each tile shows the number, a small line of your last 7 days and how today compares with your own usual. Sleep is the big tile at the top.
 - **A calmer, more refined look.** Titles are now in an elegant serif, the colours are warm ivory and champagne on a deep evening tone, and the glass is finer. The main button on each screen is a soft ivory, small labels are spaced capitals, and screens fade into each other. I wanted it to feel like a place you're glad to open, quietly.
@@ -65,6 +66,14 @@ Since the last update I've added:
 - **Wellness fund.** Put money aside in your own account for a massage, a spa day or a trip.
 - **Wearable first.** Connecting a wearable is now the first step after sign-up.
 - **Sample data** now has about four months of history, and Health shows a summary of your last 3 months.
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="docs/screenshots/readme/today-photo.png" alt="Today with your own photo next to Good afternoon, Sam, and the same photo in the profile button at the top right (sample photo)" width="220" /><br/><sub>Your photo, next to your name</sub></td>
+<td align="center" width="33%"><img src="docs/screenshots/readme/profile-photo.png" alt="Your profile: a large photo with an edit badge next to the name Sam, and Change photo (sample photo)" width="220" /><br/><sub>At the top of your profile</sub></td>
+<td align="center" width="33%"><img src="docs/screenshots/readme/photo-sheet.png" alt="Your photo: only you see it, in the app; it's never sent with a request, to Ask, or to anyone else; Choose a photo, Take a photo, Remove photo" width="220" /><br/><sub>Only you see it</sub></td>
+</tr>
+</table>
 
 I also made two decisions this month. Sensanium stays a non-medical wellbeing app for now, so no medical device certification. And the source code is now private. This repo is the public overview, and you can [try the app here](https://claude.ai/artifact/LD96zujSyhbhjV8VyR5LL5).
 

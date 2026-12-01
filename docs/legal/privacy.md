@@ -21,6 +21,11 @@ The controller is [[COMPANY]], [[ADDRESS]], [[EMAIL]]. Our data protection offic
 - Legal basis: our contract with you (Article 6(1)(b)). Allergies are health data, so for them your explicit consent (Article 9(2)(a)).
 - Kept until you change or delete them.
 
+**Your profile photo.** Optional. A photo you add so the app feels like yours.
+- Shown only to you, in the app. It isn't sent with requests, to Ask, to professionals, venues or your employer or insurer, and we don't use it to recognise you.
+- Legal basis: our contract with you (Article 6(1)(b)).
+- Kept until you remove it in Profile or delete your account. It's included in Copy my data.
+
 **Where you live and your language.** Your country and city if you give them, never your address, and the app language.
 - Used to show partner venues and professionals near you, and to know where bookings are open.
 - Legal basis: our contract with you (Article 6(1)(b)).
