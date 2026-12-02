@@ -54,6 +54,12 @@ The controller is [[COMPANY]], [[ADDRESS]], [[EMAIL]]. Our data protection offic
 - Legal basis: your explicit consent (Article 9(2)(a)).
 - Kept until you delete them.
 
+**Apple Health**, in the iPhone app, if you connect it. The sleep, heart, activity, overnight and daylight readings you allow, both in Sensanium and in Apple's own permission screen.
+- Read on your iPhone each time you open the app, and used only for your suggestions. We don't copy them to our servers. We save only that you connected it.
+- They go to Ask only if you switch on **Let Ask see my summary**, as part of that summary.
+- Never used for ads, never sold and never shared, as Apple's rules also require.
+- Legal basis: your explicit consent (Article 9(2)(a)). Stop reading it in Profile, and change what Apple Health shares in your iPhone's Settings › Health.
+
 **Wearable connections**, when available. Readings from the devices you connect, through our wearable partner.
 - Legal basis: your explicit consent (Article 9(2)(a)).
 - Kept until you disconnect or delete them.

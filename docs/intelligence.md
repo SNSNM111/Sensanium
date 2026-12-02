@@ -6,10 +6,10 @@ Every suggestion in Sensanium comes from the person's own data and shows that da
 
 | Signal | Source | Compared with |
 |---|---|---|
-| HRV (RMSSD, ms) | Wearable through Thryve | The person's own average over the previous 14 days (at least 7 days, same source) |
-| Resting heart rate (bpm) | Wearable | The person's own 14-day average |
-| Sleep last night | Wearable or self-entered | 7-night average; nights under 6h 30m are counted |
-| Steps | Wearable or self-entered | The person's usual daily steps |
+| HRV (ms) | Apple Health (SDNN) in the iPhone app, or a wearable through Thryve (RMSSD) | The person's own average over the previous 14 days (at least 7 days, same source) |
+| Resting heart rate (bpm) | Apple Health or a wearable | The person's own 14-day average |
+| Sleep last night | Apple Health, a wearable or self-entered | 7-night average; nights under 6h 30m are counted |
+| Steps | Apple Health, a wearable or self-entered | The person's usual daily steps |
 | Bedtime | Wearable (sleep start) | The person's own 14-day average bedtime |
 | Active minutes | Wearable | Daily average this week against the week before |
 | Overnight breathing rate (per minute) | Wearable | The person's own 14-day average |

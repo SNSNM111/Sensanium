@@ -37,6 +37,7 @@ An AI guide answers your questions, and every suggestion shows the data and the 
 
 Since the last update I've added:
 
+- **Apple Health.** In the iPhone app you can now connect Apple Health. You tick what Sensanium may use, and then Apple asks too. Your sleep, heart, steps, exercise, breathing rate and daylight then shape your suggestions. It stays on your phone. Sensanium reads it when you open the app and never copies it to a server. The iPhone app goes to testers through TestFlight next.
 - **The preview looks like a phone again.** On a computer or tablet the app now sits in a phone in the middle of the screen, and the background you chose fills the window around it and shows through the phone.
 - **Quieter photos.** I replaced the photos across the app with a calmer set: minimal architecture, rooms with a view, Nordic landscapes and fine-dining plates. Every trip now has its own photo, and so do the treatments, the meals and the trainer card on Fitness. They come from Pexels, which allows commercial use, and the photographers are credited in the app.
 - **Type that feels like the logo.** The titles and text are now rounded, like the Sensanium wordmark, so the whole app feels like one thing.
@@ -190,7 +191,7 @@ When you open the app, you see how you're doing in one line, then what to do tod
 
 **Simple cards, numbers on request.** Each card shows what to do, when, one plain sentence and a way to do it, with a tick for when you've done it. The data behind it, why the time fits your day and the rule Sensanium used are one tap away under **Sensanium Insight**, in a pop-up. I want the app to be easy for everyone, including people who don't want to read a page of numbers before they start their day.
 
-**Connect your wearable first.** Everything Sensanium suggests compares today with your own normal, and that normal comes from your wearable. So connecting one is the first step after creating an account, and a Start here card stays at the top of Today and Health until you do. Garmin, Oura, Withings and Polar are in testing through Thryve, and Apple Health and Health Connect are planned. In the preview nothing can be connected yet, and the app says so. You can skip it, type in your sleep and steps yourself, or try the sample data.
+**Connect your wearable first.** Everything Sensanium suggests compares today with your own normal, and that normal comes from your wearable. So connecting one is the first step after creating an account, and a Start here card stays at the top of Today and Health until you do. On iPhone you connect Apple Health. Garmin, Oura, Withings and Polar are in testing through Thryve, and Health Connect on Android is planned. In the web preview nothing can be connected, and the app says so. You can skip it, type in your sleep and steps yourself, or try the sample data.
 
 <table>
 <tr>
@@ -516,7 +517,7 @@ I come from digital operations and analytics, and I'm using modern tools to turn
 | **Backend** | Supabase: a database with row-level security on every personal table, and server functions for Ask (with spending caps), account deletion and wearables. Tested, not deployed yet |
 | **Recommendation logic** | Rules that compare each reading with the person's own usual and explain every suggestion, published in [How recommendations are chosen](docs/intelligence.md). The source code is private |
 | **Website** | [sensanium.com](https://sensanium.com), for the brand and the product vision |
-| **Wearable connection** | Through Thryve (Garmin, Oura, Withings, Polar): built and tested against reference logic, not connected to real accounts yet. Apple Health and Health Connect are planned |
+| **Wearable connection** | Through Thryve (Garmin, Oura, Withings, Polar): built and tested against reference logic, not connected to real accounts yet. Apple Health: built into the iPhone app and tested in code, first TestFlight build next. Health Connect is planned |
 | **Lifestyle marketplace (later)** | A small, curated list of partners with confirmed details; no signed venues or bookings yet |
 
 One thing I'm planning from the start: private wellbeing data stays separate from advertising, payments and partner bookings. Experiences should match what someone asks to explore. They should never be sold to someone automatically because of a sensitive health signal.
@@ -603,7 +604,7 @@ I don't know of one app that does everything Sensanium is trying to do, but ever
 3. Review the recommendation rules with domain experts, and test them properly before any AI assistant is allowed to use personal data.
 4. Put together a small set of real local experiences, with checked quality, prices and availability.
 5. Sign and verify the first doctors, trainers and addiction psychologists, and set up scheduling and payment for hourly sessions.
-6. Connect real wearables through Thryve, then Apple Health and Health Connect, and host the backend in an EU region.
+6. Put the iPhone app with Apple Health on TestFlight for the first testers, connect real wearables through Thryve, add Health Connect, and host the backend in an EU region.
 7. Add a Health folder for documents people choose to keep, such as doctors' notes or printed lab results. They'd be shown and shared, never interpreted, and only once a data protection impact assessment and a data protection officer are in place.
 8. Bring in stronger technical and specialist help as the product grows beyond a prototype.
 

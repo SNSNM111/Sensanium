@@ -20,6 +20,15 @@ This page is a product view of the rules, not legal advice. A privacy lawyer and
 | **Overnight signals** | Breathing rate and skin temperature while asleep, compared only with the person's own usual | An easier day when readings differ clearly from usual. Sensanium can't tell why and never names a cause. |
 | **Daylight** | Minutes outdoors in daylight | A daylight walk when the person has had much less than usual |
 
+**Where readings come from.** Readings can come from **Apple Health** in the iPhone app, from a wearable through Thryve (in testing), or from what the person types in. Apple Health works like this:
+
+- The person ticks the data types first (nothing is ticked for them), then iOS shows Apple's own screen to choose each type. Ticking a type also switches it on in Data & consent.
+- Sensanium reads the last five weeks on the phone each time the app opens and keeps them in memory only. Nothing from Apple Health is copied to Sensanium's server or saved on the phone by Sensanium; only the choice to connect is saved (`profiles.apple_health`). "Copy my data" says this rather than listing values Sensanium doesn't hold.
+- Where two apps or devices wrote the same thing for a day (an Apple Watch and a ring, say), the one with the most data is used, so nothing is counted twice. Steps come from Apple Health's own daily totals, which already count iPhone and Watch steps once. Sleep starting between 12:00 and 18:00 is a nap and doesn't count as a night.
+- Apple gives HRV as SDNN, while Thryve gives RMSSD. Each is compared only with the person's own usual from the same source.
+- **Profile › Wearable connections › Stop reading Apple Health** stops it at once and forgets what was read. Permission itself is removed in the iPhone's Settings › Health.
+- Apple's rules for HealthKit (App Store Review Guideline 5.1.3) match Sensanium's own: no ads, no selling, no sharing, and a privacy notice that says what is read.
+
 The **Wellness fund** isn't health data and isn't used for suggestions: it's a goal and amounts the person sets aside in their own account. It's stored apart from the journey, because "money not spent" can hint at a habit someone is leaving behind, and a concierge request about it carries only the goal. See [Wellness fund and the EU rules](wellness-fund.md).
 
 **Weight** (Fitness) is health data, so tracking is off until the person turns it on, with a clear note that it's only shown back to them and never used for suggestions, and a way to stop and delete every entry. It can also be hidden everywhere, for people for whom seeing it doesn't feel good. **Your routine** (wake and bed times, work hours, commute length and how they travel) is personal but not health data; it never includes a place or address.
