@@ -37,6 +37,7 @@ An AI guide answers your questions, and every suggestion shows the data and the 
 
 Since the last update I've added:
 
+- **Your questionnaires on Mind.** If you answered the anxiety or depression questionnaire in the Health app on your iPhone, Mind can show your latest result, word for word as Apple recorded it, with the date. It has its own tick, off until you choose it. Sensanium doesn't score it, compare it or use it for suggestions, and it never goes to Ask or onto Today. A questionnaire isn't a diagnosis, and the card says where to read more.
 - **Apple Health.** In the iPhone app you can now connect Apple Health. You tick what Sensanium may use, and then Apple asks too. Your sleep, heart, steps, exercise, breathing rate and daylight then shape your suggestions. It stays on your phone. Sensanium reads it when you open the app and never copies it to a server. The iPhone app goes to testers through TestFlight next.
 - **The preview looks like a phone again.** On a computer or tablet the app now sits in a phone in the middle of the screen, and the background you chose fills the window around it and shows through the phone.
 - **Quieter photos.** I replaced the photos across the app with a calmer set: minimal architecture, rooms with a view, Nordic landscapes and fine-dining plates. Every trip now has its own photo, and so do the treatments, the meals and the trainer card on Fitness. They come from Pexels, which allows commercial use, and the photographers are credited in the app.
@@ -219,6 +220,10 @@ Mood, stress, energy and a bit of space to reflect. It's all voluntary, and it's
 If you want, the check-in goes further: how rested, focused and connected you feel, what shaped your day (work, exercise, friends, screen time and so on), and how today went for each of your goals. Mind shows it back as trends over 7 days, 30 days or 3 months, a mood calendar you can page back through, a goal tracker, and which parts of your day tend to go with better or harder days. Those are always called patterns, never causes.
 
 **Your week** sits at the top of Mind: a face, a headline like "You're doing great" or "A mixed week", and one sentence comparing your last 7 days of check-ins with the 7 before, for example "Your mood averaged 4.0 out of 5 this week, up from 3.6 the week before. You've felt more connected." The details for each answer are one tap away. It needs three check-ins, it's never a score, and on a harder week it points gently to the support further down the page.
+
+**Your questionnaires.** On iPhone, if you tick it separately, Mind shows your newest anxiety risk (GAD-7) and depression risk (PHQ-9) from the Health app, in Apple's own words and with the date. They're shown only. Sensanium doesn't colour them, compare them or use them for anything else, and they never appear on Today. I kept them on Mind because that's where you look at how you feel, and Today is about what to do.
+
+<p align="center"><img src="docs/screenshots/readme/mind-questionnaires.png" alt="Your questionnaires on Mind, from the Health app: Anxiety risk, GAD-7, 29 Nov, Moderate, and Depression risk, PHQ-9, 29 Nov, Mild, with About these results (sample data)" width="260" /><br/><sub>Your questionnaires, as Apple recorded them · sample data</sub></p>
 
 <table>
 <tr>
