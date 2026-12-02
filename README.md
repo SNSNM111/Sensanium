@@ -37,6 +37,7 @@ An AI guide answers your questions, and every suggestion shows the data and the 
 
 Since the last update I've added:
 
+- **Wearables, ready to switch on.** Garmin, Oura, Withings and Polar through Thryve are now built for real: connect, disconnect, new readings each time you open the app, and delete. In your profile you can disconnect a wearable, delete its readings or delete everything, including your account at Thryve. It stays off until I pay for Thryve. Then I switch it on once on the server, first only for my own account to test, and nobody needs to update the app.
 - **Your questionnaires on Mind.** If you answered the anxiety or depression questionnaire in the Health app on your iPhone, Mind can show your latest result, word for word as Apple recorded it, with the date. It has its own tick, off until you choose it. Sensanium doesn't score it, compare it or use it for suggestions, and it never goes to Ask or onto Today. A questionnaire isn't a diagnosis, and the card says where to read more.
 - **Apple Health.** In the iPhone app you can now connect Apple Health. You tick what Sensanium may use, and then Apple asks too. Your sleep, heart, steps, exercise, breathing rate and daylight then shape your suggestions. It stays on your phone. Sensanium reads it when you open the app and never copies it to a server. The iPhone app goes to testers through TestFlight next.
 - **The preview looks like a phone again.** On a computer or tablet the app now sits in a phone in the middle of the screen, and the background you chose fills the window around it and shows through the phone.
@@ -192,7 +193,7 @@ When you open the app, you see how you're doing in one line, then what to do tod
 
 **Simple cards, numbers on request.** Each card shows what to do, when, one plain sentence and a way to do it, with a tick for when you've done it. The data behind it, why the time fits your day and the rule Sensanium used are one tap away under **Sensanium Insight**, in a pop-up. I want the app to be easy for everyone, including people who don't want to read a page of numbers before they start their day.
 
-**Connect your wearable first.** Everything Sensanium suggests compares today with your own normal, and that normal comes from your wearable. So connecting one is the first step after creating an account, and a Start here card stays at the top of Today and Health until you do. On iPhone you connect Apple Health. Garmin, Oura, Withings and Polar are in testing through Thryve, and Health Connect on Android is planned. In the web preview nothing can be connected, and the app says so. You can skip it, type in your sleep and steps yourself, or try the sample data.
+**Connect your wearable first.** Everything Sensanium suggests compares today with your own normal, and that normal comes from your wearable. So connecting one is the first step after creating an account, and a Start here card stays at the top of Today and Health until you do. On iPhone you connect Apple Health. Garmin, Oura, Withings and Polar connect through Thryve. That part is built and switched off until I start paying for Thryve. Health Connect on Android is planned. In the web preview nothing can be connected, and the app says so. You can skip it, type in your sleep and steps yourself, or try the sample data.
 
 <table>
 <tr>
@@ -522,7 +523,7 @@ I come from digital operations and analytics, and I'm using modern tools to turn
 | **Backend** | Supabase: a database with row-level security on every personal table, and server functions for Ask (with spending caps), account deletion and wearables. Tested, not deployed yet |
 | **Recommendation logic** | Rules that compare each reading with the person's own usual and explain every suggestion, published in [How recommendations are chosen](docs/intelligence.md). The source code is private |
 | **Website** | [sensanium.com](https://sensanium.com), for the brand and the product vision |
-| **Wearable connection** | Through Thryve (Garmin, Oura, Withings, Polar): built and tested against reference logic, not connected to real accounts yet. Apple Health: built into the iPhone app and tested in code, first TestFlight build next. Health Connect is planned |
+| **Wearable connection** | Through Thryve (Garmin, Oura, Withings, Polar): built in the app and on the server, with connect, disconnect, fresh readings each time the app opens and delete. Switched off with one server setting until I sign with Thryve, then on without a new app build. Not yet tried with real accounts. Apple Health: built into the iPhone app and tested in code, first TestFlight build next. Health Connect is planned |
 | **Lifestyle marketplace (later)** | A small, curated list of partners with confirmed details; no signed venues or bookings yet |
 
 One thing I'm planning from the start: private wellbeing data stays separate from advertising, payments and partner bookings. Experiences should match what someone asks to explore. They should never be sold to someone automatically because of a sensitive health signal.
