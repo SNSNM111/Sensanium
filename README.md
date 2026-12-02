@@ -14,7 +14,7 @@
 
 <a href="https://claude.ai/artifact/LD96zujSyhbhjV8VyR5LL5"><img src="docs/screenshots/readme/qr-preview.png" alt="QR code that opens the interactive Sensanium app on your phone" width="150" /></a>
 
-<sub><b>Scan to open the app on your phone.</b> On a computer or tablet, the <a href="https://claude.ai/artifact/LD96zujSyhbhjV8VyR5LL5">same link</a> opens it with the background filling the whole screen.</sub>
+<sub><b>Scan to open the app on your phone.</b> On a computer or tablet, the <a href="https://claude.ai/artifact/LD96zujSyhbhjV8VyR5LL5">same link</a> opens it inside a phone, with your background filling the screen around it.</sub>
 
 </div>
 
@@ -37,6 +37,7 @@ An AI guide answers your questions, and every suggestion shows the data and the 
 
 Since the last update I've added:
 
+- **The preview looks like a phone again.** On a computer or tablet the app now sits in a phone in the middle of the screen, and the background you chose fills the window around it and shows through the phone.
 - **Quieter photos.** I replaced the photos across the app with a calmer set: minimal architecture, rooms with a view, Nordic landscapes and fine-dining plates. Every trip now has its own photo, and so do the treatments, the meals and the trainer card on Fitness. They come from Pexels, which allows commercial use, and the photographers are credited in the app.
 - **Type that feels like the logo.** The titles and text are now rounded, like the Sensanium wordmark, so the whole app feels like one thing.
 - **Five backgrounds.** In your profile you can choose the scene behind every screen: three dusk photos (mountains over a lake, a fjord and misty blue hills) and two drawn ones. Aura is soft clouds of colour. Dream is a cartoon-style landscape in gradients, with rolling hills, round trees, a low moon and stars.
