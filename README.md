@@ -579,7 +579,7 @@ The app is now ready for those three levers. Bookings sit next to Today, with on
 
 ### Use of the €300k
 
-Two people for the first 12 months, me (€60k) and a technical co-founder (€54k), and **€186k for the business**: marketing, running costs, legal and GDPR, professionals and the travel concierge, research, tools and a reserve.
+Half of it builds the product and half grows and protects the business. €150k goes to the product: a team of two, me and a technical co-founder, plus the app, data and AI running costs and user research. €85k goes to growth: marketing and community, and setting up the professionals and the travel concierge. €65k covers legal, GDPR, operations and a reserve.
 
 The [financial plan](docs/financial-plan.md) and the [pitch deck](docs/pitch/Sensanium_pitch_deck.pdf) show how I'd use the €300k, plus a five-year plan: about 1,300 paying members after year one and roughly 59,000 by year five, with monthly break-even late in year five. Every number is a planning assumption, not a result. The plan only works if people stay much longer than is normal for apps like this, so marketing spend waits until the pilot shows people come back. I'd rather prove first that people find it useful every day, and let the money side follow from that.
 

@@ -17,14 +17,15 @@ This page sets out how I would use a €300k pre-seed round and what the next fi
 
 | | Amount | What it pays for |
 | --- | ---: | --- |
-| **Founder salary** | **€60k** | €5,000 a month for 12 months, full-time on Sensanium |
-| **Technical co-founder** | **€54k** | €4,500 a month for 12 months plus equity; builds the app, backend and data with me |
-| **Business** | **€186k** | |
+| **Product and team** | **€150k** | |
+| Team of two | | Me and a technical co-founder, full-time for 12 months; we build the app, backend and data with AI coding tools |
+| App, data & AI running costs | | Thryve wearable data, Supabase, OpenAI with spending caps, app stores |
+| Design & user research | | Interviews, usability tests |
+| **Growth** | **€85k** | |
 | Marketing & community | €65k | Mostly after month 6, once 40% of beta users still return in week 4 |
-| App, data & AI running costs | €24k | Thryve wearable data, Supabase, OpenAI with spending caps, app stores |
-| Legal, GDPR, privacy & security, insurance | €32k | Company set-up, terms, data protection assessment, security test, liability insurance |
 | Professional network & travel concierge | €20k | Signing and checking professionals, partner stays, booking set-up |
-| Design & user research | €12k | Interviews, usability tests |
+| **Operations and safety** | **€65k** | |
+| Legal, GDPR, privacy & security, insurance | €32k | Company set-up, terms, data protection assessment, security test, liability insurance |
 | Operations & tools | €13k | Software, accounting, travel to partners |
 | Contingency | €20k | Held in reserve |
 | **Total** | **€300k** | |
@@ -57,7 +58,7 @@ The public beta is planned to be **ready to download in spring 2027**, on iPhone
 | Email, crash reports and analytics (free plans) | €0 |
 | **Total a month** | **≈ €540–570** |
 
-A three-month beta costs about **€2,230–3,070** in total, paid from the €24k running-cost and €32k legal lines above. Thryve is about 90% of the monthly cost; above 500 users its plan starts at €1,000 a month.
+A three-month beta costs about **€2,230–3,070** in total, paid from the running-cost and legal lines above. Thryve is about 90% of the monthly cost; above 500 users its plan starts at €1,000 a month.
 
 Sources: [Apple Developer Program](https://developer.apple.com/programs/whats-included/), [Google Play Console](https://support.google.com/googleplay/android-developer/answer/6112435), [KvK registration](https://ondernemersplein.overheid.nl/inschrijven-bij-kvk/), [Supabase pricing](https://supabase.com/pricing), [Thryve pricing](https://www.thryve.health/pricing).
 
